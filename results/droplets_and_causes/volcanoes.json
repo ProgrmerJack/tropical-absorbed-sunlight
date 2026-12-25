@@ -1,0 +1,16 @@
+{
+ "winds_out": {
+  "slope": -0.5002426810468347,
+  "effect_on_the_globe": 0.04319648570943926,
+  "half_width_turned_maps": 0.0537131503196174,
+  "half_width_runs": 0.03769673300729197,
+  "share_of_turned_maps_as_large": 0.08571428571428572
+ },
+ "with_weather": {
+  "slope": -0.5339912827155404,
+  "effect_on_the_globe": 0.04611071323325848,
+  "half_width_turned_maps": 0.07068616707146663,
+  "half_width_runs": 0.0756419763548991,
+  "share_of_turned_maps_as_large": 0.22857142857142856
+ }
+}

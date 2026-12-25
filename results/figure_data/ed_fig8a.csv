@@ -1,0 +1,11 @@
+Model,Response of absorbed sunlight to warming (W m-2 per degree C),Rise of absorbed sunlight 2003-2018 (W m-2 per decade),Climate sensitivity (degrees C)
+ACCESS-ESM1-6,1.1054,0.629,3.5762
+CanESM5-1,0.5155,0.4581,5.6274
+ICON-XPP-1-1,0.3686,0.1645,2.47
+UKCM2-0-LL,1.4146,0.5159,3.4902
+UKESM1-3-LL,1.5592,0.7273,5.2692
+GFDL AM4,0.754,0.5755,3.8901
+CESM2,1.3129,0.6874,5.1479
+NorESM2,0.5021,0.6708,2.5632
+HadGEM3,1.6345,0.7315,5.5456
+Satellites (90 % half-width 0.15),,0.58,

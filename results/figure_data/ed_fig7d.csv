@@ -1,0 +1,57 @@
+Swing,Group,Member,Absorbed sunlight above the own line of 2003-2017 (W m-2)
+Nov 2016 to Jul 2017,the planet,mean,0.7797
+Nov 2016 to Jul 2017,models drawn to the real atmosphere,mean,0.5575
+Nov 2016 to Jul 2017,models drawn to the real atmosphere,90 % half-width of the mean,0.1201
+Nov 2016 to Jul 2017,models drawn to the real atmosphere,GEOS,0.742
+Nov 2016 to Jul 2017,models drawn to the real atmosphere,JMA,0.5128
+Nov 2016 to Jul 2017,models drawn to the real atmosphere,IFS,0.5612
+Nov 2016 to Jul 2017,models drawn to the real atmosphere,GFS,0.7653
+Nov 2016 to Jul 2017,models drawn to the real atmosphere,NCEP 1990s,0.2896
+Nov 2016 to Jul 2017,models drawn to the real atmosphere,AM4,0.4618
+Nov 2016 to Jul 2017,models drawn to the real atmosphere,CAM7,0.5696
+Nov 2016 to Jul 2017,"seasonal forecasts, second month",mean,0.2702
+Nov 2016 to Jul 2017,"seasonal forecasts, second month",90 % half-width of the mean,0.0736
+Nov 2016 to Jul 2017,"seasonal forecasts, second month",cmcc_4,0.3832
+Nov 2016 to Jul 2017,"seasonal forecasts, second month",dwd_22,0.2554
+Nov 2016 to Jul 2017,"seasonal forecasts, second month",eccc,0.309
+Nov 2016 to Jul 2017,"seasonal forecasts, second month",ecmwf_51,0.3321
+Nov 2016 to Jul 2017,"seasonal forecasts, second month",jma_3,0.14
+Nov 2016 to Jul 2017,"seasonal forecasts, second month",meteo_france_9,0.2015
+Nov 2016 to Jul 2017,models given only the ocean surface,mean,0.5989
+Nov 2016 to Jul 2017,models given only the ocean surface,90 % half-width of the mean,0.0718
+Nov 2016 to Jul 2017,models given only the ocean surface,ACCESS-ESM1-6,0.5584
+Nov 2016 to Jul 2017,models given only the ocean surface,CanESM5-1,0.5724
+Nov 2016 to Jul 2017,models given only the ocean surface,ICON-XPP-1-1,0.7342
+Nov 2016 to Jul 2017,models given only the ocean surface,MRI-ESM3-4,0.6084
+Nov 2016 to Jul 2017,models given only the ocean surface,UKCM2-0-LL,0.7382
+Nov 2016 to Jul 2017,models given only the ocean surface,UKCM2a-0-HH,0.5599
+Nov 2016 to Jul 2017,models given only the ocean surface,UKESM1-3-LL,0.6173
+Nov 2016 to Jul 2017,models given only the ocean surface,GFDL-CM4,0.4026
+Sep 2019 to May 2020,the planet,mean,0.7737
+Sep 2019 to May 2020,models drawn to the real atmosphere,mean,0.4811
+Sep 2019 to May 2020,models drawn to the real atmosphere,90 % half-width of the mean,0.1555
+Sep 2019 to May 2020,models drawn to the real atmosphere,GEOS,0.6341
+Sep 2019 to May 2020,models drawn to the real atmosphere,JMA,0.2265
+Sep 2019 to May 2020,models drawn to the real atmosphere,IFS,0.6906
+Sep 2019 to May 2020,models drawn to the real atmosphere,GFS,0.6322
+Sep 2019 to May 2020,models drawn to the real atmosphere,NCEP 1990s,0.6386
+Sep 2019 to May 2020,models drawn to the real atmosphere,AM4,0.2374
+Sep 2019 to May 2020,models drawn to the real atmosphere,CAM7,0.3083
+Sep 2019 to May 2020,"seasonal forecasts, second month",mean,0.1007
+Sep 2019 to May 2020,"seasonal forecasts, second month",90 % half-width of the mean,0.1415
+Sep 2019 to May 2020,"seasonal forecasts, second month",cmcc_4,0.3587
+Sep 2019 to May 2020,"seasonal forecasts, second month",dwd_22,0.0258
+Sep 2019 to May 2020,"seasonal forecasts, second month",eccc,0.1476
+Sep 2019 to May 2020,"seasonal forecasts, second month",ecmwf_51,0.2133
+Sep 2019 to May 2020,"seasonal forecasts, second month",jma_3,-0.1033
+Sep 2019 to May 2020,"seasonal forecasts, second month",meteo_france_9,-0.0377
+Sep 2019 to May 2020,models given only the ocean surface,mean,-0.2852
+Sep 2019 to May 2020,models given only the ocean surface,90 % half-width of the mean,0.0881
+Sep 2019 to May 2020,models given only the ocean surface,ACCESS-ESM1-6,-0.457
+Sep 2019 to May 2020,models given only the ocean surface,CanESM5-1,-0.3474
+Sep 2019 to May 2020,models given only the ocean surface,ICON-XPP-1-1,-0.2368
+Sep 2019 to May 2020,models given only the ocean surface,MRI-ESM3-4,-0.3921
+Sep 2019 to May 2020,models given only the ocean surface,UKCM2-0-LL,-0.263
+Sep 2019 to May 2020,models given only the ocean surface,UKCM2a-0-HH,-0.1347
+Sep 2019 to May 2020,models given only the ocean surface,UKESM1-3-LL,-0.0778
+Sep 2019 to May 2020,models given only the ocean surface,GFDL-CM4,-0.3729

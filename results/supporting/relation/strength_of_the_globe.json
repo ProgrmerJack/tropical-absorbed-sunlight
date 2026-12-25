@@ -1,0 +1,59 @@
+{
+ "main version": {
+  "slope_2003_2018": 1.0923726909969886,
+  "slope_2019_2025": 2.176744891862739,
+  "line_within_2019_2025": {
+   "slope": [
+    1.9191519251372207,
+    0.46799334060999054
+   ],
+   "constant": 0.11975543953310963
+  },
+  "surplus_with_one_slope": 0.32010694757775254,
+  "error_of_left_out_years": {
+   "one slope": 0.04268009394592353,
+   "one slope and a surplus since 2019": 0.0246940506943281,
+   "another slope since 2019": 0.016414090274876232,
+   "another slope and a surplus since 2019": 0.016218169619220825
+  },
+  "correlation_of_remainder_and_ocean_2019_2025": 0.8706371726400299
+ },
+ "without 0.28 of the newest instrument": {
+  "slope_2003_2018": 1.0923726909969886,
+  "slope_2019_2025": 1.7780300960967748,
+  "line_within_2019_2025": {
+   "slope": [
+    1.391332450178593,
+    0.5038655910454249
+   ],
+   "constant": 0.17977644010248095
+  },
+  "surplus_with_one_slope": 0.25222267015201105,
+  "error_of_left_out_years": {
+   "one slope": 0.027624928594189423,
+   "one slope and a surplus since 2019": 0.017088419922850272,
+   "another slope since 2019": 0.018536297438927568,
+   "another slope and a surplus since 2019": 0.016608370563061126
+  },
+  "correlation_of_remainder_and_ocean_2019_2025": 0.573394256368668
+ },
+ "emissions as a line": {
+  "slope_2003_2018": 1.1351725225520775,
+  "slope_2019_2025": 2.010017161938671,
+  "line_within_2019_2025": {
+   "slope": [
+    1.5489330773934407,
+    0.4585633891845305
+   ],
+   "constant": 0.21435883094305494
+  },
+  "surplus_with_one_slope": 0.3146244734613512,
+  "error_of_left_out_years": {
+   "one slope": 0.03604316768129552,
+   "one slope and a surplus since 2019": 0.018397687668823187,
+   "another slope since 2019": 0.021233626195179635,
+   "another slope and a surplus since 2019": 0.017266103947286122
+  },
+  "correlation_of_remainder_and_ocean_2019_2025": 0.7333599126071189
+ }
+}

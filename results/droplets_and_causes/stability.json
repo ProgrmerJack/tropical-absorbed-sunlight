@@ -1,0 +1,21 @@
+{
+ "reanalyses": {
+  "JRA-3Q": 0.254,
+  "MERRA-2": 0.311,
+  "ERA5": 0.316
+ },
+ "models": {
+  "UKCM2-0-LL r1i1p1f1": 0.184,
+  "UKCM2-0-LL r2i1p1f1": 0.202,
+  "UKCM2-0-LL r3i1p1f1": 0.167,
+  "UKCM2-0-LL r4i1p1f1": 0.184,
+  "UKCM2-0-LL r5i1p1f1": 0.178,
+  "UKESM1-3-LL r1i1p1f1": 0.208,
+  "UKESM1-3-LL r2i1p1f1": 0.201,
+  "CanESM5-1 r1i1p2f1": 0.179,
+  "CanESM5-1 r2i1p2f1": 0.184,
+  "CanESM5-1 r3i1p2f1": 0.202,
+  "UKCM2a-0-HH r1i1p1f1": 0.167,
+  "MRI-ESM3-4 r1i1p1f1": 0.211
+ }
+}

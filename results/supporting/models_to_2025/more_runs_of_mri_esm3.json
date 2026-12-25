@@ -1,0 +1,21 @@
+{
+ "one run": {
+  "trend_of_the_difference": 0.012584101084087803,
+  "correlation": 0.9540062121472807,
+  "without_trends": 0.9053344545515772,
+  "difference_2019_2021": 0.5543055239605637
+ },
+ "four runs": {
+  "trend_of_the_difference": 0.008520234365007387,
+  "correlation": 0.9509066398929225,
+  "without_trends": 0.8986583622941201,
+  "difference_2019_2021": 0.5429796828785886
+ },
+ "largest change of a yearly mean of the eight models, 2003-2021": 0.030531632556443793,
+ "trend 2003-2018 by run, 60 S-60 N": {
+  "1": 0.6690031327166583,
+  "2": 0.6326094759075547,
+  "3": 0.8029632498508409,
+  "4": 0.7014804074021526
+ }
+}

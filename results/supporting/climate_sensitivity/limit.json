@@ -1,0 +1,852 @@
+{
+ "departures": {
+  "sunlight": {
+   "first": [
+    -0.738448253004869,
+    0.17150013661872943,
+    26
+   ],
+   "second": [
+    0.5545097838740073,
+    0.1429637676510971,
+    40
+   ]
+  },
+  "heat": {
+   "first": [
+    0.35445109030052036,
+    0.17552236760882292,
+    26
+   ],
+   "second": [
+    -0.1535631215739169,
+    0.14650166730162398,
+    40
+   ]
+  }
+ },
+ "premise": {
+  "change of 2002, older models": {
+   "models": 42,
+   "r": 0.3697365362962825,
+   "r_90": [
+    0.12406458942978012,
+    0.5726981737658202
+   ],
+   "slope_per_K": 0.06042133761769826,
+   "below_2p5K": [
+    5,
+    -0.7954082484926133
+   ],
+   "others": -0.7154791748968652,
+   "range": [
+    -1.2322470528741543,
+    -0.3584026424321136
+   ],
+   "values": {
+    "ACCESS-ESM1-5": [
+     3.86,
+     -0.5078032709787588
+    ],
+    "BCC-CSM2-MR": [
+     3.03,
+     -0.5541014762989224
+    ],
+    "BCC-ESM1": [
+     3.254720038664252,
+     -0.8025015913135018
+    ],
+    "CAMS-CSM1-0": [
+     2.32,
+     -0.8200433527973428
+    ],
+    "CESM2": [
+     5.24,
+     -0.6261773075641645
+    ],
+    "CESM2-FV2": [
+     5.164626628936494,
+     -0.5614171688632956
+    ],
+    "CESM2-WACCM": [
+     4.75,
+     -0.784874293188457
+    ],
+    "CESM2-WACCM-FV2": [
+     4.79855538768658,
+     -0.6211850968180871
+    ],
+    "CIESM": [
+     5.54,
+     -0.6285130660395974
+    ],
+    "CMCC-CM2-SR5": [
+     3.553348106571406,
+     -0.5828776442787053
+    ],
+    "CNRM-CM6-1": [
+     4.96,
+     -0.5288115760530171
+    ],
+    "CNRM-CM6-1-HR": [
+     4.327072882761777,
+     -0.5775097226897883
+    ],
+    "CNRM-ESM2-1": [
+     4.71,
+     -0.6081753170224872
+    ],
+    "CanESM5": [
+     5.62,
+     -0.5988063621797907
+    ],
+    "E3SM-1-0": [
+     5.34,
+     -0.7109276883481662
+    ],
+    "EC-Earth3": [
+     4.11,
+     -0.8316771190817255
+    ],
+    "EC-Earth3-AerChem": [
+     3.8686131128421866,
+     -0.7738970714583707
+    ],
+    "EC-Earth3-Veg": [
+     4.3,
+     -0.6571422075286656
+    ],
+    "FGOALS-f3-L": [
+     3.01,
+     -0.6517021174561697
+    ],
+    "FGOALS-g3": [
+     2.8,
+     -0.8082832268994425
+    ],
+    "GFDL-CM4": [
+     3.94,
+     -0.512344680548266
+    ],
+    "GISS-E2-1-G": [
+     2.72,
+     -0.6137072616459777
+    ],
+    "GISS-E2-2-G": [
+     2.39,
+     -0.7908670433356754
+    ],
+    "HadGEM3-GC31-LL": [
+     5.58,
+     -0.49393818488388413
+    ],
+    "HadGEM3-GC31-MM": [
+     5.439908226028159,
+     -0.6475417654231331
+    ],
+    "IITM-ESM": [
+     2.37,
+     -0.6519849687057293
+    ],
+    "INM-CM4-8": [
+     1.85,
+     -0.9045134160327762
+    ],
+    "INM-CM5-0": [
+     1.9,
+     -0.8096324615915428
+    ],
+    "IPSL-CM6A-LR": [
+     4.52,
+     -1.0635195606787051
+    ],
+    "KACE-1-0-G": [
+     4.69,
+     -0.6659497188683676
+    ],
+    "MIROC-ES2L": [
+     2.6605264351565174,
+     -0.7205751166954768
+    ],
+    "MIROC6": [
+     2.56,
+     -0.8451577746284333
+    ],
+    "MPI-ESM-1-2-HAM": [
+     2.954485561926625,
+     -0.9877460817553158
+    ],
+    "MPI-ESM1-2-HR": [
+     2.96,
+     -0.8803758054045778
+    ],
+    "MPI-ESM1-2-LR": [
+     3.02,
+     -0.7902796739813234
+    ],
+    "MRI-ESM2-0": [
+     3.17,
+     -1.0612982583235995
+    ],
+    "NESM3": [
+     4.7,
+     -1.2322470528741543
+    ],
+    "NorCPM1": [
+     3.0317257208870005,
+     -0.5092445142940892
+    ],
+    "NorESM2-LM": [
+     2.58,
+     -1.1229046679521841
+    ],
+    "SAM0-UNICON": [
+     3.7228789302772793,
+     -0.7184811832047869
+    ],
+    "TaiESM1": [
+     4.35,
+     -0.8326322035285098
+    ],
+    "UKESM1-0-LL": [
+     5.37,
+     -0.3584026424321136
+    ]
+   }
+  },
+  "second departure, new models": {
+   "models": 6,
+   "r": -0.06316733921007923,
+   "r_90": [
+    -0.76699701067228,
+    0.7096555634607785
+   ],
+   "slope_per_K": -0.0036840630629028912,
+   "below_2p5K": [
+    1,
+    0.43744995346054755
+   ],
+   "others": 0.5563452890923151,
+   "range": [
+    0.43744995346054755,
+    0.6015812434513553
+   ],
+   "values": {
+    "ACCESS-ESM1-6": [
+     3.576237569996197,
+     0.595868542818847
+    ],
+    "CanESM5-1": [
+     5.627389210864203,
+     0.4967534250631676
+    ],
+    "ICON-XPP-1-1": [
+     2.47,
+     0.43744995346054755
+    ],
+    "UKCM2-0-LL": [
+     3.490196348991557,
+     0.5920883880458906
+    ],
+    "UKESM1-3-LL": [
+     5.269223445515858,
+     0.49543484608231475
+    ],
+    "GFDL-CM4": [
+     3.89012524170708,
+     0.6015812434513553
+    ]
+   }
+  }
+ },
+ "trend_per_unit_departure": {
+  "first": -0.14246372055193277,
+  "second": 0.2575305717669554
+ },
+ "first_as_seen_by_the_most_sensitive": [
+  -0.6170942038838938,
+  0.17150013661872943
+ ],
+ "cases": {
+  "as published": {
+   "sunlight": {
+    "trend": 0.8162036551900661,
+    "half_width": 0.2012431871597314,
+    "half_width_statistical": 0.2012431871597314,
+    "n_eff": 52.47406766442601
+   },
+   "heat": {
+    "trend": -0.3014812226767062,
+    "half_width": 0.15779515601885502,
+    "half_width_statistical": 0.15779515601885502,
+    "n_eff": 65.31991944055837
+   },
+   "limit_of_sensitivity_K": 2.9656608196601693,
+   "below_2.5K": {
+    "runs": 10,
+    "sunlight": 0,
+    "heat": 0,
+    "both": 0
+   },
+   "below_3K": {
+    "runs": 78,
+    "sunlight": 0,
+    "heat": 15,
+    "both": 0
+   },
+   "all": {
+    "runs": 285,
+    "sunlight": 72,
+    "heat": 113,
+    "both": 35
+   }
+  },
+  "values of models in the first departure": {
+   "sunlight": {
+    "trend": 0.7118108164439036,
+    "half_width": 0.3308055133580753,
+    "half_width_statistical": 0.3299020131628625,
+    "n_eff": 23.733092589413257
+   },
+   "heat": {
+    "trend": -0.251373235607096,
+    "half_width": 0.17765943963246034,
+    "half_width_statistical": 0.175890869527154,
+    "n_eff": 54.277148686772755
+   },
+   "limit_of_sensitivity_K": 1.824416112613797,
+   "with_the_published_width": {
+    "limit_of_sensitivity_K": 2.449219026874246,
+    "below_2p5K_both": 0
+   },
+   "below_2.5K": {
+    "runs": 10,
+    "sunlight": 2,
+    "heat": 3,
+    "both": 0
+   },
+   "below_3K": {
+    "runs": 78,
+    "sunlight": 6,
+    "heat": 35,
+    "both": 3
+   },
+   "all": {
+    "runs": 285,
+    "sunlight": 136,
+    "heat": 142,
+    "both": 86
+   }
+  },
+  "values of models in the second departure": {
+   "sunlight": {
+    "trend": 0.6740081067824144,
+    "half_width": 0.24216593733966277,
+    "half_width_statistical": 0.23935080926369612,
+    "n_eff": 41.253257460588884
+   },
+   "heat": {
+    "trend": -0.2621023101265278,
+    "half_width": 0.16050134578253664,
+    "half_width_statistical": 0.15600394338792578,
+    "n_eff": 67.1363686798385
+   },
+   "limit_of_sensitivity_K": 2.072400826550008,
+   "with_the_published_width": {
+    "limit_of_sensitivity_K": 2.255730466127779,
+    "below_2p5K_both": 0
+   },
+   "below_2.5K": {
+    "runs": 10,
+    "sunlight": 0,
+    "heat": 1,
+    "both": 0
+   },
+   "below_3K": {
+    "runs": 78,
+    "sunlight": 0,
+    "heat": 25,
+    "both": 0
+   },
+   "all": {
+    "runs": 285,
+    "sunlight": 119,
+    "heat": 122,
+    "both": 74
+   }
+  },
+  "values of models in both departures": {
+   "sunlight": {
+    "trend": 0.569615268036252,
+    "half_width": 0.2694999895662335,
+    "half_width_statistical": 0.26585289858227706,
+    "n_eff": 36.411752454494234
+   },
+   "heat": {
+    "trend": -0.21199432305691626,
+    "half_width": 0.17101288520462102,
+    "half_width_statistical": 0.1649141496448535,
+    "n_eff": 61.380422104579225
+   },
+   "limit_of_sensitivity_K": 1.429830626683017,
+   "with_the_published_width": {
+    "limit_of_sensitivity_K": 1.7394055261679924,
+    "below_2p5K_both": 1
+   },
+   "below_2.5K": {
+    "runs": 10,
+    "sunlight": 4,
+    "heat": 4,
+    "both": 2
+   },
+   "below_3K": {
+    "runs": 78,
+    "sunlight": 21,
+    "heat": 42,
+    "both": 15
+   },
+   "all": {
+    "runs": 285,
+    "sunlight": 158,
+    "heat": 131,
+    "both": 90
+   }
+  },
+  "values of models in both departures, second as against coupled models": {
+   "sunlight": {
+    "trend": 0.6348463445791146,
+    "half_width": 0.26783015008685424,
+    "half_width_statistical": 0.24661109319569743,
+    "n_eff": 39.951147793555926
+   },
+   "heat": {
+    "trend": -0.21199432305691626,
+    "half_width": 0.17101288520462102,
+    "half_width_statistical": 0.1649141496448535,
+    "n_eff": 61.380422104579225
+   },
+   "limit_of_sensitivity_K": 1.7561765584988311,
+   "with_the_published_width": {
+    "limit_of_sensitivity_K": 1.9565759688390185,
+    "below_2p5K_both": 0
+   },
+   "below_2.5K": {
+    "runs": 10,
+    "sunlight": 3,
+    "heat": 4,
+    "both": 1
+   },
+   "below_3K": {
+    "runs": 78,
+    "sunlight": 10,
+    "heat": 42,
+    "both": 7
+   },
+   "all": {
+    "runs": 285,
+    "sunlight": 140,
+    "heat": 131,
+    "both": 74
+   }
+  },
+  "values of models in both departures, least favourable": {
+   "sunlight": {
+    "trend": 0.6520019050798406,
+    "half_width": 0.2603507756206124,
+    "half_width_statistical": 0.23846712217386395,
+    "n_eff": 41.582983097593534
+   },
+   "heat": {
+    "trend": -0.21199432305691626,
+    "half_width": 0.17101288520462102,
+    "half_width_statistical": 0.1649141496448535,
+    "n_eff": 61.380422104579225
+   },
+   "limit_of_sensitivity_K": 1.876346972971845,
+   "with_the_published_width": {
+    "limit_of_sensitivity_K": 2.0402616298181697,
+    "below_2p5K_both": 0
+   },
+   "below_2.5K": {
+    "runs": 10,
+    "sunlight": 1,
+    "heat": 4,
+    "both": 0
+   },
+   "below_3K": {
+    "runs": 78,
+    "sunlight": 2,
+    "heat": 42,
+    "both": 1
+   },
+   "all": {
+    "runs": 285,
+    "sunlight": 126,
+    "heat": 131,
+    "both": 63
+   }
+  },
+  "months of both left out": {
+   "sunlight": {
+    "trend": 0.844866234934709,
+    "half_width": 0.3952616298287495,
+    "half_width_statistical": 0.3952616298287495,
+    "n_eff": 20.05655441674763
+   },
+   "heat": {
+    "trend": -0.29271628221698365,
+    "half_width": 0.20848205118419608,
+    "half_width_statistical": 0.20848205118419608,
+    "n_eff": 49.21919547832802
+   },
+   "limit_of_sensitivity_K": 2.159046854175412,
+   "with_the_published_width": {
+    "limit_of_sensitivity_K": 3.1054782818291593,
+    "below_2p5K_both": 0
+   },
+   "below_2.5K": {
+    "runs": 10,
+    "sunlight": 0,
+    "heat": 2,
+    "both": 0
+   },
+   "below_3K": {
+    "runs": 78,
+    "sunlight": 0,
+    "heat": 32,
+    "both": 0
+   },
+   "all": {
+    "runs": 285,
+    "sunlight": 129,
+    "heat": 160,
+    "both": 100
+   }
+  },
+  "months of the second left out": {
+   "sunlight": {
+    "trend": 0.8236032375189546,
+    "half_width": 0.3481989514052516,
+    "half_width_statistical": 0.3481989514052516,
+    "n_eff": 22.969268113365963
+   },
+   "heat": {
+    "trend": -0.2983775609030076,
+    "half_width": 0.18670425654101533,
+    "half_width_statistical": 0.18670425654101533,
+    "n_eff": 54.71776959340574
+   },
+   "limit_of_sensitivity_K": 2.28489895665221,
+   "with_the_published_width": {
+    "limit_of_sensitivity_K": 3.001756343215723,
+    "below_2p5K_both": 0
+   },
+   "below_2.5K": {
+    "runs": 10,
+    "sunlight": 0,
+    "heat": 0,
+    "both": 0
+   },
+   "below_3K": {
+    "runs": 78,
+    "sunlight": 0,
+    "heat": 21,
+    "both": 0
+   },
+   "all": {
+    "runs": 285,
+    "sunlight": 124,
+    "heat": 135,
+    "both": 91
+   }
+  },
+  "beginning in May 2002": {
+   "sunlight": {
+    "trend": 0.8339354696145173,
+    "half_width": 0.22985940899148033,
+    "half_width_statistical": 0.22985940899148033,
+    "n_eff": 44.64793383901261
+   },
+   "heat": {
+    "trend": -0.2964830218163999,
+    "half_width": 0.17628648944475592,
+    "half_width_statistical": 0.17628648944475592,
+    "n_eff": 58.90495920223852
+   },
+   "limit_of_sensitivity_K": 2.912566149380668,
+   "with_the_published_width": {
+    "limit_of_sensitivity_K": 3.0521574753891993,
+    "below_2p5K_both": 0
+   },
+   "below_2.5K": {
+    "runs": 10,
+    "sunlight": 0,
+    "heat": 0,
+    "both": 0
+   },
+   "below_3K": {
+    "runs": 78,
+    "sunlight": 0,
+    "heat": 18,
+    "both": 0
+   },
+   "all": {
+    "runs": 285,
+    "sunlight": 77,
+    "heat": 127,
+    "both": 43
+   }
+  }
+ },
+ "tied_ocean_2001_2023": {
+  "model": [
+   0.5698715810040943,
+   0.33685740735467135,
+   12.153414494177616
+  ],
+  "satellites": [
+   0.783743293029551,
+   0.19287459361809067,
+   55.66149662509158
+  ],
+  "satellites_minus_model": [
+   0.21387171202545635,
+   0.15162146409982097,
+   90.15888131177013
+  ]
+ },
+ "free_running_2003_2018": {
+  "satellites": [
+   0.5780930986459524,
+   0.30349244581866475
+  ],
+  "models": {
+   "ACCESS-CM2": {
+    "ecs": 4.73,
+    "trend": 0.8947198274692794,
+    "runs": 1
+   },
+   "ACCESS-ESM1-5": {
+    "ecs": 3.86,
+    "trend": 0.5210665029975863,
+    "runs": 1
+   },
+   "AWI-CM-1-1-MR": {
+    "ecs": 3.13,
+    "trend": 0.2954340395518533,
+    "runs": 1
+   },
+   "BCC-CSM2-MR": {
+    "ecs": 3.03,
+    "trend": 0.27715827523533204,
+    "runs": 1
+   },
+   "BCC-ESM1": {
+    "ecs": 3.254720038664252,
+    "trend": 0.45493018745083097,
+    "runs": 1
+   },
+   "CAMS-CSM1-0": {
+    "ecs": 2.32,
+    "trend": 0.09831669288989145,
+    "runs": 2
+   },
+   "CESM2-WACCM": {
+    "ecs": 4.75,
+    "trend": 0.5009272848113294,
+    "runs": 1
+   },
+   "CESM2": {
+    "ecs": 5.24,
+    "trend": 0.2981073908797429,
+    "runs": 2
+   },
+   "CIESM": {
+    "ecs": 5.54,
+    "trend": 0.6642042969915618,
+    "runs": 1
+   },
+   "CMCC-CM2-SR5": {
+    "ecs": 3.553348106571406,
+    "trend": -0.4842732685891004,
+    "runs": 1
+   },
+   "CMCC-ESM2": {
+    "ecs": 3.5768891864676724,
+    "trend": -0.46297337438624125,
+    "runs": 1
+   },
+   "CNRM-CM6-1-HR": {
+    "ecs": 4.327072882761777,
+    "trend": 0.5549715975368257,
+    "runs": 1
+   },
+   "CNRM-CM6-1": {
+    "ecs": 4.96,
+    "trend": 0.2529718281203368,
+    "runs": 1
+   },
+   "CNRM-ESM2-1": {
+    "ecs": 4.71,
+    "trend": 0.4270870249301447,
+    "runs": 1
+   },
+   "CanESM5": {
+    "ecs": 5.62,
+    "trend": 0.5613982415972656,
+    "runs": 50
+   },
+   "EC-Earth3-AerChem": {
+    "ecs": 3.8686131128421866,
+    "trend": 0.40125832135203593,
+    "runs": 1
+   },
+   "EC-Earth3-CC": {
+    "ecs": 4.230871276276654,
+    "trend": 0.06054778504190981,
+    "runs": 1
+   },
+   "EC-Earth3-Veg-LR": {
+    "ecs": 4.231888886346553,
+    "trend": 0.2221271193337522,
+    "runs": 1
+   },
+   "EC-Earth3-Veg": {
+    "ecs": 4.3,
+    "trend": 0.31807869679624556,
+    "runs": 1
+   },
+   "EC-Earth3": {
+    "ecs": 4.11,
+    "trend": 0.39944027887041067,
+    "runs": 1
+   },
+   "FGOALS-f3-L": {
+    "ecs": 3.01,
+    "trend": 0.6027322925426579,
+    "runs": 1
+   },
+   "FGOALS-g3": {
+    "ecs": 2.8,
+    "trend": 0.0687878767327665,
+    "runs": 1
+   },
+   "GFDL-CM4": {
+    "ecs": 3.94,
+    "trend": 0.3187087187694985,
+    "runs": 1
+   },
+   "GFDL-ESM4": {
+    "ecs": 2.67,
+    "trend": 0.37304539782437784,
+    "runs": 1
+   },
+   "GISS-E2-1-G": {
+    "ecs": 2.72,
+    "trend": 0.28200764994710475,
+    "runs": 1
+   },
+   "GISS-E2-1-H": {
+    "ecs": 3.08,
+    "trend": 0.27005468898353485,
+    "runs": 1
+   },
+   "GISS-E2-2-G": {
+    "ecs": 2.39,
+    "trend": 0.3554428695439865,
+    "runs": 1
+   },
+   "HadGEM3-GC31-LL": {
+    "ecs": 5.58,
+    "trend": 0.9990960719420537,
+    "runs": 1
+   },
+   "IITM-ESM": {
+    "ecs": 2.37,
+    "trend": 0.20236144643680723,
+    "runs": 1
+   },
+   "INM-CM4-8": {
+    "ecs": 1.85,
+    "trend": -0.031634647207226994,
+    "runs": 1
+   },
+   "INM-CM5-0": {
+    "ecs": 1.9,
+    "trend": 0.1007476060005961,
+    "runs": 2
+   },
+   "IPSL-CM6A-LR": {
+    "ecs": 4.52,
+    "trend": 0.35319653730150746,
+    "runs": 11
+   },
+   "KACE-1-0-G": {
+    "ecs": 4.69,
+    "trend": 1.1874785014784455,
+    "runs": 1
+   },
+   "MIROC-ES2L": {
+    "ecs": 2.6605264351565174,
+    "trend": 0.38362271111955065,
+    "runs": 1
+   },
+   "MIROC6": {
+    "ecs": 2.56,
+    "trend": 0.11125118682690249,
+    "runs": 1
+   },
+   "MPI-ESM-1-2-HAM": {
+    "ecs": 2.954485561926625,
+    "trend": 0.3482258768955337,
+    "runs": 1
+   },
+   "MPI-ESM1-2-HR": {
+    "ecs": 2.96,
+    "trend": 0.1699404009440364,
+    "runs": 1
+   },
+   "MPI-ESM1-2-LR": {
+    "ecs": 3.02,
+    "trend": -0.06021061769253747,
+    "runs": 1
+   },
+   "MRI-ESM2-0": {
+    "ecs": 3.17,
+    "trend": 0.5015680492634891,
+    "runs": 1
+   },
+   "NESM3": {
+    "ecs": 4.7,
+    "trend": 0.7995804058269802,
+    "runs": 1
+   },
+   "NorESM2-LM": {
+    "ecs": 2.58,
+    "trend": 0.6913199007134508,
+    "runs": 1
+   },
+   "NorESM2-MM": {
+    "ecs": 2.43,
+    "trend": 0.39340666793261414,
+    "runs": 1
+   },
+   "TaiESM1": {
+    "ecs": 4.35,
+    "trend": 0.5390916501641241,
+    "runs": 1
+   },
+   "UKESM1-0-LL": {
+    "ecs": 5.37,
+    "trend": 0.994449583593306,
+    "runs": 1
+   }
+  },
+  "correlation": 0.49632470624048003,
+  "below_2p5K": 6,
+  "below_2p5K_inside": 2,
+  "above_inside": 24,
+  "mean_low": 0.18644010593277804,
+  "mean_rest": 0.3971349720833654
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "exposure_change": {
+  "volcanoes": -0.15135161816567688,
+  "man-made": -0.09434686007415215
+ },
+ "droplets": {
+  "Aqua": {
+   "volcanoes": 0.02966128006215535,
+   "others": 0.0062506111657554654,
+   "false_worlds": [
+    -0.002191916730555915,
+    0.010176733609001619
+   ],
+   "as_large_in_false_worlds": 0.0
+  },
+  "Suomi NPP": {
+   "volcanoes": 0.023573010226813428,
+   "others": -0.0996991159446999,
+   "false_worlds": [
+    -0.001936978943935384,
+    0.00701690268598459
+   ],
+   "as_large_in_false_worlds": 0.0
+  }
+ },
+ "sunlight": {
+  "CERES minus models": {
+   "volcanoes": 0.3422763935152637,
+   "others": -0.22447657192168757,
+   "false_worlds": [
+    0.01951114174009004,
+    0.49077384943440266
+   ],
+   "as_large_in_false_worlds": 0.3142857142857143,
+   "globe": -0.032404816024494944,
+   "globe_half_width": 0.07643282800117014
+  },
+  "CERES alone": {
+   "volcanoes": -0.3218372826508119,
+   "others": 1.9800249520313848,
+   "false_worlds": [
+    0.016800352324367083,
+    0.6424128090120815
+   ],
+   "as_large_in_false_worlds": 0.6285714285714286,
+   "globe": 0.030469755237904995,
+   "globe_half_width": 0.10004898955711765
+  }
+ },
+ "through_droplets": {
+  "volcanoes": -0.013861540117805384,
+  "half_width": 0.007823406659128906,
+  "others": -0.0026669924864623613,
+  "liquid_cover": 0.26573316999801133,
+  "per_unit_ln_N": 7.1659476564570666
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "cmip7_toa": {
+  "amip": {
+   "ACCESS-ESM1-6": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f1", "r8i1p1f1", "r9i1p1f1", "r10i1p1f1"],
+   "CanESM5-1": ["r1i1p2f1", "r2i1p2f1", "r3i1p2f1"],
+   "ICON-XPP-1-1": ["r1i1p1f1"],
+   "MRI-ESM3-4": ["r1i1p1f1"],
+   "UKCM2-0-LL": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"],
+   "UKCM2a-0-HH": ["r1i1p1f1"],
+   "UKESM1-3-LL": ["r1i1p1f1", "r2i1p1f1"]
+  },
+  "ceresmip-amip": {
+   "GFDL-CM4": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"]
+  },
+  "ceresmip-amip-noaer": {
+   "GFDL-CM4": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"]
+  },
+  "ceresmip-amip-nudge": {
+   "GFDL-CM4": ["r1i1p1f1"]
+  },
+  "historical": {
+   "ACCESS-ESM1-6": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f1", "r8i1p1f1", "r9i1p1f1", "r10i1p1f1"],
+   "CAS-ESM2-1-CSM": ["r1i1p1f1"],
+   "CanESM5-1": ["r1i1p2f1", "r2i1p2f1", "r3i1p2f1", "r4i1p2f1", "r5i1p2f1", "r6i1p2f1", "r7i1p2f1", "r8i1p2f1", "r9i1p2f1", "r10i1p2f1", "r11i1p2f1", "r12i1p2f1"],
+   "CanESM6-0-MR": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f1", "r8i1p1f1", "r9i1p1f1", "r10i1p1f1", "r11i1p1f1", "r12i1p1f1"],
+   "FGOALS-g3-5": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f1", "r8i1p1f1", "r9i1p1f1", "r10i1p1f1", "r11i1p1f1", "r12i1p1f1"],
+   "GFDL-ESM4p5": ["r1i1p1f1"],
+   "ICON-XPP-1-1": ["r1i1p1f1"],
+   "IPSL-CM7A": ["r1i1p1f1"],
+   "KACE-2-0-G": ["r1i1p1f1", "r2i1p1f1", "r7i1p1f1"],
+   "MRI-ESM3-4": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1"],
+   "UKCM2-0-LL": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f1", "r8i1p1f1", "r9i1p1f1", "r10i1p1f1", "r11i1p1f1", "r12i1p1f1"],
+   "UKCM2a-0-HH": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1"],
+   "UKESM1-3-LL": ["r1i1p1f2", "r2i1p1f2", "r3i1p1f2", "r4i1p1f2", "r5i1p1f2", "r6i1p1f2"]
+  },
+  "esm-hist": {
+   "ACCESS-ESM1-6": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f1", "r8i1p1f1", "r9i1p1f1", "r10i1p1f1", "r11i1p1f1", "r12i1p1f1"],
+   "CNRM-ESM2-1e": ["r6i1p1f1"],
+   "CanESM5-1": ["r1i1p2f1", "r2i1p2f1", "r3i1p2f1", "r4i1p2f1", "r5i1p2f1", "r6i1p2f1", "r7i1p2f1", "r8i1p2f1", "r9i1p2f1", "r10i1p2f1", "r11i1p2f1", "r12i1p2f1"],
+   "CanESM6-0-MR": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f1", "r8i1p1f1", "r9i1p1f1", "r10i1p1f1", "r11i1p1f1", "r12i1p1f1"],
+   "EC-Earth3-ESM-1-1": ["r1i1p1f1", "r4i1p1f1"],
+   "UKESM1-3-LL": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f2", "r8i1p1f2"]
+  },
+  "assim-to-2019": {
+   "MRI-ESM2-0": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f1", "r8i1p1f1", "r9i1p1f1", "r10i1p1f1"]
+  },
+  "assim-from-2020": {
+   "MRI-ESM2-0": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1", "r6i1p1f1", "r7i1p1f1", "r8i1p1f1", "r9i1p1f1", "r10i1p1f1"]
+  }
+ },
+ "cmip7_sfc": {
+  "amip": {
+   "ACCESS-ESM1-6": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1"],
+   "CanESM5-1": ["r1i1p2f1", "r2i1p2f1", "r3i1p2f1"],
+   "ICON-XPP-1-1": ["r1i1p1f1"],
+   "MRI-ESM3-4": ["r1i1p1f1"],
+   "UKCM2-0-LL": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1"],
+   "UKCM2a-0-HH": ["r1i1p1f1"],
+   "UKESM1-3-LL": ["r1i1p1f1", "r2i1p1f1"]
+  },
+  "ceresmip-amip": {
+   "GFDL-CM4": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1"]
+  }
+ },
+ "cmip7_future": {
+  "historical": {
+   "ACCESS-ESM1-6": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"],
+   "CanESM6-0-MR": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"],
+   "FGOALS-g3-5": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"],
+   "ICON-XPP-1-1": ["r1i1p1f1"],
+   "KACE-2-0-G": ["r1i1p1f1", "r2i1p1f1", "r7i1p1f1"],
+   "UKCM2-0-LL": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"]
+  },
+  "esm-hist": {
+   "CanESM5-1": ["r1i1p2f1", "r2i1p2f1", "r3i1p2f1", "r4i1p2f1", "r5i1p2f1"],
+   "UKESM1-3-LL": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"]
+  },
+  "scen7-m": {
+   "ACCESS-ESM1-6": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"],
+   "CanESM6-0-MR": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"],
+   "ICON-XPP-1-1": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"],
+   "UKCM2-0-LL": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r5i1p1f1", "r6i1p1f1"]
+  },
+  "esm-scen7-m": {
+   "CanESM5-1": ["r1i1p2f1", "r2i1p2f1", "r3i1p2f1", "r4i1p2f1", "r5i1p2f1"],
+   "UKESM1-3-LL": ["r1i1p1f1", "r2i1p1f1", "r3i1p1f1", "r4i1p1f1", "r5i1p1f1"]
+  },
+  "abrupt-4xCO2": {
+   "ACCESS-ESM1-6": ["r1i1p1f1"],
+   "CanESM5-1": ["r1i1p2f1"],
+   "CanESM6-0-MR": ["r1i1p1f1"],
+   "FGOALS-g3-5": ["r1i1p1f1"],
+   "ICON-XPP-1-1": ["r1i1p1f1"],
+   "UKCM2-0-LL": ["r1i1p1f1"],
+   "UKESM1-3-LL": ["r1i1p1f1"]
+  }
+ },
+ "cmip7_ecs": {
+  "abrupt-4xCO2": {
+   "ACCESS-ESM1-6": ["r1i1p1f1"],
+   "CanESM5-1": ["r1i1p2f1"],
+   "CanESM6-0-MR": ["r1i1p1f1"],
+   "ICON-XPP-1-1": ["r1i1p1f1"],
+   "UKCM2-0-LL": ["r1i1p1f1"],
+   "UKESM1-3-LL": ["r1i1p1f1"]
+  },
+  "piControl": {
+   "ACCESS-ESM1-6": ["r1i1p1f1"],
+   "CanESM6-0-MR": ["r1i1p1f1"],
+   "UKCM2-0-LL": ["r1i1p1f1"],
+   "UKESM1-3-LL": ["r1i1p1f1"]
+  }
+ }
+}

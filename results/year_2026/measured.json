@@ -1,0 +1,315 @@
+{
+ "tropics": {
+  "rest_by_month": {
+   "2025-01": 0.914,
+   "2025-02": 0.347,
+   "2025-03": 0.705,
+   "2025-04": 0.418,
+   "2025-05": -0.058,
+   "2025-06": 0.146,
+   "2025-07": -0.386,
+   "2025-08": 0.277,
+   "2025-09": 0.567,
+   "2025-10": 0.327,
+   "2025-11": 0.15,
+   "2025-12": 0.551,
+   "2026-01": 0.644,
+   "2026-02": 0.588,
+   "2026-03": 0.216,
+   "2026-04": 0.575,
+   "2026-05": -0.512,
+   "2026-06": 0.34,
+   "2026-07": 0.543,
+   "2026-08": -0.581,
+   "2026-09": -0.028
+  },
+  "January to July 2026": {
+   "measured": 0.9244085914921436,
+   "predicted": 0.9166480742104084,
+   "predicted_without_surplus": 0.5823089955142955,
+   "half_width": 0.3914952137601639,
+   "rest": 0.3421085914921436
+  },
+  "August 2025 to July 2026": {
+   "measured": 0.7536810885128578,
+   "predicted": 0.7325180591602214,
+   "predicted_without_surplus": 0.3981789804641086,
+   "half_width": 0.3232672518931307,
+   "rest": 0.35551442184619114
+  },
+  "August and September 2026": {
+   "measured": 0.6857256360997894,
+   "predicted": 1.3245444015220584,
+   "predicted_without_surplus": 0.9902053228259456,
+   "half_width": 0.6026027707779509,
+   "rest": -0.30447436390021054
+  },
+  "August 2026": {
+   "measured": 0.305306632325518,
+   "predicted": 1.220250680251349,
+   "predicted_without_surplus": 0.8859116015552363,
+   "half_width": 0.7559387545424526,
+   "rest": -0.5805933676744819
+  },
+  "September 2026": {
+   "measured": 1.0661446398740608,
+   "predicted": 1.428838122792768,
+   "predicted_without_surplus": 1.094499044096655,
+   "half_width": 0.7047613246227707,
+   "rest": -0.028355360125939144
+  },
+  "January to September 2026": {
+   "measured": 0.8713679347382871,
+   "predicted": 1.0072917025018862,
+   "predicted_without_surplus": 0.6729526238057733,
+   "half_width": 0.3788814618189994,
+   "rest": 0.19842349029384268
+  },
+  "against_2019_2025": {
+   "January to July 2026": {
+    "rest": 0.3421085914921436,
+    "change": [
+     0.007774067682619845,
+     0.3364642844018474
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.04610655737704918,
+    "share_of_teachers_that_fall_as_far": 0.5215163934426229
+   },
+   "August 2025 to July 2026": {
+    "rest": 0.35551442184619114,
+    "change": [
+     0.021179898036667366,
+     0.24558398627610986
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.017418032786885244,
+    "share_of_teachers_that_fall_as_far": 0.548155737704918
+   },
+   "August and September 2026": {
+    "rest": -0.30447436390021054,
+    "change": [
+     -0.6388088877097343,
+     0.5675128511167774
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.14344262295081966,
+    "share_of_teachers_that_fall_as_far": 0.030737704918032786
+   },
+   "January to September 2026": {
+    "rest": 0.19842349029384268,
+    "change": [
+     -0.1359110335156811,
+     0.3213602026498364
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.0471311475409836,
+    "share_of_teachers_that_fall_as_far": 0.22438524590163936
+   },
+   "October 2025 to September 2026": {
+    "rest": 0.23445510719978135,
+    "change": [
+     -0.09987941660974242,
+     0.2626964522770551
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.017418032786885244,
+    "share_of_teachers_that_fall_as_far": 0.26331967213114754
+   }
+  }
+ },
+ "beyond_30": {
+  "rest_by_month": {
+   "2025-01": 0.77,
+   "2025-02": 0.383,
+   "2025-03": 0.511,
+   "2025-04": -0.166,
+   "2025-05": -0.142,
+   "2025-06": 0.029,
+   "2025-07": 0.386,
+   "2025-08": 0.248,
+   "2025-09": 0.383,
+   "2025-10": -0.046,
+   "2025-11": 0.761,
+   "2025-12": 0.282,
+   "2026-01": 0.575,
+   "2026-02": 0.834,
+   "2026-03": 0.233,
+   "2026-04": -0.32,
+   "2026-05": -0.202,
+   "2026-06": -0.239,
+   "2026-07": 0.021,
+   "2026-08": 0.138,
+   "2026-09": 0.406
+  },
+  "January to July 2026": {
+   "measured": 0.7807118854286647,
+   "predicted": 0.7460763277653354,
+   "predicted_without_surplus": 0.6518409616691239,
+   "half_width": 0.33459391606122835,
+   "rest": 0.12888331400009323
+  },
+  "August 2025 to July 2026": {
+   "measured": 0.922617149013611,
+   "predicted": 0.8058944426459632,
+   "predicted_without_surplus": 0.7116590765497517,
+   "half_width": 0.29142164933127496,
+   "rest": 0.21096714901361105
+  },
+  "August and September 2026": {
+   "measured": 1.0098060484402502,
+   "predicted": 0.8319268390879722,
+   "predicted_without_surplus": 0.7376914729917606,
+   "half_width": 0.4081231289806985,
+   "rest": 0.27210604844025027
+  },
+  "August 2026": {
+   "measured": 0.8946883385681659,
+   "predicted": 0.8504451463493573,
+   "predicted_without_surplus": 0.7562097802531458,
+   "half_width": 0.501892938945571,
+   "rest": 0.13848833856816595
+  },
+  "September 2026": {
+   "measured": 1.1249237583123346,
+   "predicted": 0.8134085318265871,
+   "predicted_without_surplus": 0.7191731657303756,
+   "half_width": 0.5177319747380962,
+   "rest": 0.4057237583123346
+  },
+  "January to September 2026": {
+   "measured": 0.8316216994312392,
+   "predicted": 0.7651542191703659,
+   "predicted_without_surplus": 0.6709188530741543,
+   "half_width": 0.3072124936838876,
+   "rest": 0.16071058832012813
+  },
+  "against_2019_2025": {
+   "January to July 2026": {
+    "rest": 0.12888331400009323,
+    "change": [
+     0.03465236161914084,
+     0.26324394777384236
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.26741803278688525,
+    "share_of_teachers_that_fall_as_far": 0.5840163934426229
+   },
+   "August 2025 to July 2026": {
+    "rest": 0.21096714901361105,
+    "change": [
+     0.11673619663265866,
+     0.19849257961041195
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.18032786885245902,
+    "share_of_teachers_that_fall_as_far": 0.8637295081967213
+   },
+   "August and September 2026": {
+    "rest": 0.27210604844025027,
+    "change": [
+     0.17787509605929788,
+     0.3457869081417718
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.3135245901639344,
+    "share_of_teachers_that_fall_as_far": 0.8165983606557377
+   },
+   "January to September 2026": {
+    "rest": 0.16071058832012813,
+    "change": [
+     0.06647963593917575,
+     0.22530885665048583
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.2305327868852459,
+    "share_of_teachers_that_fall_as_far": 0.7090163934426229
+   },
+   "October 2025 to September 2026": {
+    "rest": 0.20367274712560404,
+    "change": [
+     0.10944179474465165,
+     0.19907163040419254
+    ],
+    "share_of_teachers_that_fall_to_zero": 0.17930327868852458,
+    "share_of_teachers_that_fall_as_far": 0.8483606557377049
+   }
+  }
+ },
+ "globe": {
+  "January to July 2026": {
+   "measured": 1.7051204769208081,
+   "predicted": 1.6627244019757437,
+   "predicted_without_surplus": 1.2341499571834194,
+   "half_width": 0.5227129293972257,
+   "rest": 0.47099190549223685
+  },
+  "August 2025 to July 2026": {
+   "measured": 1.6762982375264688,
+   "predicted": 1.5384125018061847,
+   "predicted_without_surplus": 1.1098380570138604,
+   "half_width": 0.45158288054440426,
+   "rest": 0.5664815708598022
+  },
+  "August and September 2026": {
+   "measured": 1.6955316845400397,
+   "predicted": 2.156471240610031,
+   "predicted_without_surplus": 1.7278967958177063,
+   "half_width": 0.724302020169679,
+   "rest": -0.03236831545996027
+  },
+  "August 2026": {
+   "measured": 1.199994970893684,
+   "predicted": 2.0706958266007063,
+   "predicted_without_surplus": 1.642121381808382,
+   "half_width": 0.8865847048443459,
+   "rest": -0.44210502910631594
+  },
+  "September 2026": {
+   "measured": 2.1910683981863954,
+   "predicted": 2.2422466546193554,
+   "predicted_without_surplus": 1.8136722098270308,
+   "half_width": 0.8674845695968385,
+   "rest": 0.37736839818639545
+  },
+  "January to September 2026": {
+   "measured": 1.7029896341695263,
+   "predicted": 1.7724459216722521,
+   "predicted_without_surplus": 1.3438714768799276,
+   "half_width": 0.4995868665162447,
+   "rest": 0.35913407861397084
+  }
+ },
+ "highest_values": {
+  "globe, January to July": {
+   "2026": 1.71,
+   "2023": 1.59,
+   "2025": 1.48,
+   "2017": 1.11,
+   "2019": 0.92
+  },
+  "globe, January to September": {
+   "2023": 1.76,
+   "2026": 1.7,
+   "2025": 1.52,
+   "2024": 1.04,
+   "2019": 0.94
+  },
+  "tropics, three months": {
+   "2023-12": 1.327,
+   "2023-11": 1.214,
+   "2023-10": 1.111,
+   "2023-03": 1.073,
+   "2026-04": 1.053
+  },
+  "globe, three months": {
+   "2023-10": 2.235,
+   "2026-02": 2.184,
+   "2026-03": 2.161,
+   "2023-09": 2.16,
+   "2025-03": 2.153
+  }
+ },
+ "pairs_of_months_as_low_as_august_and_september": {
+  "2003-2018": {
+   "as_low": 6,
+   "pairs": 191
+  },
+  "2019-2025": {
+   "as_low": 0,
+   "pairs": 83
+  }
+ },
+ "largest_part_of_the_ocean_before_2026_tropics": 0.5594
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the data archive and, once published, the paper."
+type: software
+title: "Code for 'The tropics absorb more sunlight than warming and known emissions explain'"
+doi: 10.5281/zenodo.25638177
+authors:
+  - family-names: Ashuraliyev
+    given-names: Abduxoliq
+    affiliation: "Independent researcher, Tashkent, Uzbekistan"
+    orcid: "https://orcid.org/0009-0003-5482-5526"
+license: MIT
+repository-code: "https://github.com/ProgrmerJack/tropical-absorbed-sunlight"
+keywords:
+  - absorbed sunlight
+  - Earth energy imbalance
+  - tropical clouds
+  - CERES
+  - El Niño
+  - climate models

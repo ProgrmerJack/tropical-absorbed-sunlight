@@ -1,0 +1,34 @@
+{
+ "Hawaii (Kilauea)": {
+  "MODIS-Aqua": {
+   "change_percent": -16.372042439287647,
+   "half_width": 11.146537717051544,
+   "elsewhere": 127,
+   "as_large_elsewhere": 0,
+   "spread_elsewhere": 4.052038950204856
+  },
+  "VIIRS Suomi NPP": {
+   "change_percent": -16.109975826108503,
+   "half_width": 10.984190440487216,
+   "elsewhere": 127,
+   "as_large_elsewhere": 0,
+   "spread_elsewhere": 3.931697166056911
+  }
+ },
+ "Vanuatu (Ambrym, Aoba)": {
+  "MODIS-Aqua": {
+   "change_percent": -6.03980378013479,
+   "half_width": 6.8678922101007425,
+   "elsewhere": 88,
+   "as_large_elsewhere": 13,
+   "spread_elsewhere": 4.705080470054641
+  },
+  "VIIRS Suomi NPP": {
+   "change_percent": -7.022712436354572,
+   "half_width": 4.965550033124438,
+   "elsewhere": 88,
+   "as_large_elsewhere": 3,
+   "spread_elsewhere": 4.53475692383058
+  }
+ }
+}

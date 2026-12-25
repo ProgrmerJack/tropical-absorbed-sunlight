@@ -1,0 +1,7 @@
+Instrument,Clouds,The ocean's contribution is learned from,"Absorbed sunlight not explained, 30 S-30 N, 2019-2021 (W m-2 of the global mean)",90 % half-width (W m-2)
+CERES,Below 3 km,learned from the satellites,0.0896,0.1722
+CERES,Above 3 km,learned from the satellites,0.2293,0.1159
+CERES,Below 3 km,low clouds of the ECMWF model,0.1876,0.1702
+MISR,Below 3 km,learned from the satellites,0.099,0.1814
+MISR,Above 3 km,learned from the satellites,0.1891,0.1454
+MISR,Below 3 km,low clouds of the ECMWF model,0.2043,0.1694

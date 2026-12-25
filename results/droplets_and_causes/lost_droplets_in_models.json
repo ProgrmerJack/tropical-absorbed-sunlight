@@ -1,0 +1,421 @@
+{
+ "models": {
+  "GFDL-CM4": {
+   "notes": {
+    "radius_um": [
+     6.002776487228972,
+     3.064079397100035,
+     8.611998928245159
+    ],
+    "radius_usable": false
+   },
+   "counts": {
+    "in the model": {
+     "tropical seas": {
+      "change_of_ln_number": 0.07843922561266521,
+      "sunlight_per_unit": -9.889715805735621,
+      "sunlight_per_unit_in_clouds": -7.317165704605543,
+      "half_width_by_weather": 1.9912724018626335
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.06840923259459096,
+      "sunlight_per_unit": -9.610521998772064,
+      "sunlight_per_unit_in_clouds": -7.045197955052734,
+      "half_width_by_weather": 1.5173700552569456
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.13789395366918614,
+      "sunlight_per_unit": -9.26216745833939,
+      "sunlight_per_unit_in_clouds": -6.843564598979702,
+      "half_width_by_weather": 1.2258164641563971
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.011954584171614121,
+      "sunlight_per_unit": -7.780276211242045,
+      "sunlight_per_unit_in_clouds": -4.456118355949633,
+      "half_width_by_weather": 9.98800178756593
+     }
+    }
+   }
+  },
+  "GFDL-ESM4": {
+   "notes": {
+    "radius_um": [
+     5.808168870616758,
+     3.025035181596852,
+     8.806102187387904
+    ],
+    "radius_usable": false
+   },
+   "counts": {
+    "in the model": {
+     "tropical seas": {
+      "change_of_ln_number": 0.07162599914954053,
+      "sunlight_per_unit": -9.786827475475485,
+      "sunlight_per_unit_in_clouds": -6.94670121598167,
+      "half_width_by_weather": 1.6337370985197972
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.06363777617922048,
+      "sunlight_per_unit": -8.730244062592488,
+      "sunlight_per_unit_in_clouds": -6.10079246539399,
+      "half_width_by_weather": 1.3326378054625183
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.12928421379146074,
+      "sunlight_per_unit": -6.898305467744459,
+      "sunlight_per_unit_in_clouds": -4.788148850616832,
+      "half_width_by_weather": 1.2032385931988607
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.013444285305643164,
+      "sunlight_per_unit": -5.780798080875956,
+      "sunlight_per_unit_in_clouds": -2.9876991114451186,
+      "half_width_by_weather": 10.01526587966641
+     }
+    }
+   }
+  },
+  "MIROC6": {
+   "notes": {
+    "radius_um": [
+     12.503144700497533,
+     10.705137805433868,
+     14.322118326061982
+    ],
+    "radius_usable": true
+   },
+   "counts": {
+    "in the model": {
+     "tropical seas": {
+      "change_of_ln_number": 0.051486478356744164,
+      "sunlight_per_unit": -29.395082532170687,
+      "sunlight_per_unit_in_clouds": -25.809382095661476,
+      "half_width_by_weather": 3.0585791085153535
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.04348185696996736,
+      "sunlight_per_unit": -32.187050755929874,
+      "sunlight_per_unit_in_clouds": -28.78553520237279,
+      "half_width_by_weather": 2.2375989243902557
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.08598371763608456,
+      "sunlight_per_unit": -24.13372165340194,
+      "sunlight_per_unit_in_clouds": -21.66027998643671,
+      "half_width_by_weather": 1.8320064989317728
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.005000899139824451,
+      "sunlight_per_unit": -163.1860772981577,
+      "sunlight_per_unit_in_clouds": -155.69114872188499,
+      "half_width_by_weather": 34.57735453972848
+     }
+    },
+    "as a satellite counts": {
+     "tropical seas": {
+      "change_of_ln_number": 0.057506842205906405,
+      "sunlight_per_unit": -26.31772537897884,
+      "sunlight_per_unit_in_clouds": -23.107410208880033,
+      "half_width_by_weather": 2.7996874601143706
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.044070024821516354,
+      "sunlight_per_unit": -31.757475583973743,
+      "sunlight_per_unit_in_clouds": -28.401357374830443,
+      "half_width_by_weather": 2.3329750653092445
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.06459326111585466,
+      "sunlight_per_unit": -32.12575232007646,
+      "sunlight_per_unit_in_clouds": -28.833215200759803,
+      "half_width_by_weather": 3.158113607649513
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.005269541051544499,
+      "sunlight_per_unit": -154.86682912404518,
+      "sunlight_per_unit_in_clouds": -147.75399301488494,
+      "half_width_by_weather": 78.73820325968417
+     }
+    }
+   }
+  },
+  "MRI-ESM2-0": {
+   "notes": {
+    "radius_um": [
+     16.417204602057833,
+     14.275719706190973,
+     18.731892702171827
+    ],
+    "radius_usable": true
+   },
+   "counts": {
+    "in the model": {
+     "tropical seas": {
+      "change_of_ln_number": 0.19038477103995025,
+      "sunlight_per_unit": -17.859772551759892,
+      "sunlight_per_unit_in_clouds": -16.026060763108905,
+      "half_width_by_weather": 0.9393652631777467
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.16005727590505847,
+      "sunlight_per_unit": -16.862912228587426,
+      "sunlight_per_unit_in_clouds": -15.179457000758884,
+      "half_width_by_weather": 0.7051488057598541
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.26478002655898414,
+      "sunlight_per_unit": -13.107908043028075,
+      "sunlight_per_unit_in_clouds": -11.660438139788054,
+      "half_width_by_weather": 0.6388821430536776
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.04284112292297789,
+      "sunlight_per_unit": -19.284270563561993,
+      "sunlight_per_unit_in_clouds": -18.271058037575443,
+      "half_width_by_weather": 2.8465656890647124
+     }
+    },
+    "as a satellite counts": {
+     "tropical seas": {
+      "change_of_ln_number": 0.13376031900464744,
+      "sunlight_per_unit": -25.42030950131224,
+      "sunlight_per_unit_in_clouds": -22.810336666069176,
+      "half_width_by_weather": 1.3347645912227768
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.12020983050039712,
+      "sunlight_per_unit": -22.452671165898415,
+      "sunlight_per_unit_in_clouds": -20.21118012683172,
+      "half_width_by_weather": 0.9541397947903515
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.22307063341291047,
+      "sunlight_per_unit": -15.558803893927635,
+      "sunlight_per_unit_in_clouds": -13.840688364512362,
+      "half_width_by_weather": 0.7700769429461313
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.03937828893846135,
+      "sunlight_per_unit": -20.980083898124917,
+      "sunlight_per_unit_in_clouds": -19.87777184894661,
+      "half_width_by_weather": 3.3556933115223044
+     }
+    }
+   }
+  },
+  "NorESM2-LM": {
+   "notes": {
+    "radius_um": [
+     47.760984945838345,
+     14.984466027069882,
+     114.80612934778566
+    ],
+    "radius_usable": false
+   },
+   "counts": {
+    "in the model": {
+     "tropical seas": {
+      "change_of_ln_number": 0.1802974410472282,
+      "sunlight_per_unit": -8.928408600389865,
+      "sunlight_per_unit_in_clouds": -7.953557687981874,
+      "half_width_by_weather": 1.090512725308949
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.15414546412349941,
+      "sunlight_per_unit": -9.879125335443948,
+      "sunlight_per_unit_in_clouds": -8.972818769903116,
+      "half_width_by_weather": 0.9949405890650782
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.28243446853441373,
+      "sunlight_per_unit": -13.646890419675215,
+      "sunlight_per_unit_in_clouds": -12.884413013120694,
+      "half_width_by_weather": 1.2421068509922581
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.03378843334845176,
+      "sunlight_per_unit": -4.610286508367549,
+      "sunlight_per_unit_in_clouds": -3.866390057977969,
+      "half_width_by_weather": 6.681937295058193
+     }
+    }
+   }
+  },
+  "NorESM2-MM": {
+   "notes": {
+    "radius_um": [
+     45.59686391938619,
+     12.913079248417286,
+     113.70675879283638
+    ],
+    "radius_usable": false
+   },
+   "counts": {
+    "in the model": {
+     "tropical seas": {
+      "change_of_ln_number": 0.19404792142030933,
+      "sunlight_per_unit": -8.301473640974438,
+      "sunlight_per_unit_in_clouds": -7.377571984926049,
+      "half_width_by_weather": 0.8358489169463904
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.16628196129389408,
+      "sunlight_per_unit": -9.74825526322572,
+      "sunlight_per_unit_in_clouds": -8.939337093080107,
+      "half_width_by_weather": 0.7922607926883671
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.30440543223693206,
+      "sunlight_per_unit": -11.191264198062685,
+      "sunlight_per_unit_in_clouds": -10.589803639753269,
+      "half_width_by_weather": 0.5774231555136135
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.03752402557295131,
+      "sunlight_per_unit": -19.611100209226073,
+      "sunlight_per_unit_in_clouds": -19.204044109321625,
+      "half_width_by_weather": 7.462526662753309
+     }
+    }
+   }
+  },
+  "UKCM2-0-LL": {
+   "notes": {},
+   "counts": {
+    "in the model": {
+     "tropical seas": {
+      "change_of_ln_number": 0.13093392922476052,
+      "sunlight_per_unit": -5.525029719040251,
+      "sunlight_per_unit_in_clouds": -4.133100094892343,
+      "half_width_by_weather": 1.1326421362973618
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.1068222973146488,
+      "sunlight_per_unit": -5.777450396215092,
+      "sunlight_per_unit_in_clouds": -4.238638694112124,
+      "half_width_by_weather": 1.1572901151114943
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.1776040566562226,
+      "sunlight_per_unit": -7.240700485923632,
+      "sunlight_per_unit_in_clouds": -5.21782869562725,
+      "half_width_by_weather": 0.8551054949957411
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.0199634265814361,
+      "sunlight_per_unit": -2.6673684588090194,
+      "sunlight_per_unit_in_clouds": -1.2793315542926917,
+      "half_width_by_weather": 11.484844868585856
+     }
+    }
+   }
+  },
+  "UKESM1-0-LL": {
+   "notes": {
+    "radius_um": [
+     10.857558354355984,
+     9.591234869461644,
+     11.755807319820669
+    ],
+    "radius_usable": true
+   },
+   "counts": {
+    "in the model": {
+     "tropical seas": {
+      "change_of_ln_number": 0.2723414958783694,
+      "sunlight_per_unit": -5.734977895607325,
+      "sunlight_per_unit_in_clouds": -4.577561773077633,
+      "half_width_by_weather": 0.4081240400325506
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.22476943715526876,
+      "sunlight_per_unit": -6.159677479530295,
+      "sunlight_per_unit_in_clouds": -5.096035650276562,
+      "half_width_by_weather": 0.3103884337221061
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.33743518408762896,
+      "sunlight_per_unit": -7.423190697548688,
+      "sunlight_per_unit_in_clouds": -6.582389634002765,
+      "half_width_by_weather": 0.5286870376862192
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.06709453674654303,
+      "sunlight_per_unit": -6.575917666863137,
+      "sunlight_per_unit_in_clouds": -5.747499035343059,
+      "half_width_by_weather": 1.9278691973329336
+     }
+    },
+    "as a satellite counts": {
+     "tropical seas": {
+      "change_of_ln_number": 0.13399705099283976,
+      "sunlight_per_unit": -11.656021138872243,
+      "sunlight_per_unit_in_clouds": -9.303637740671025,
+      "half_width_by_weather": 0.8309418535068338
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.11169636077131662,
+      "sunlight_per_unit": -12.395276180632264,
+      "sunlight_per_unit_in_clouds": -10.254882584589915,
+      "half_width_by_weather": 0.626685477082913
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.18028749828044932,
+      "sunlight_per_unit": -13.89361848955528,
+      "sunlight_per_unit_in_clouds": -12.319932768888428,
+      "half_width_by_weather": 0.9908012299492519
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.02977476741445034,
+      "sunlight_per_unit": -14.818189623454872,
+      "sunlight_per_unit_in_clouds": -12.951428968690884,
+      "half_width_by_weather": 4.376881920243366
+     }
+    }
+   }
+  },
+  "UKESM1-3-LL": {
+   "notes": {},
+   "counts": {
+    "in the model": {
+     "tropical seas": {
+      "change_of_ln_number": 0.1986568329174743,
+      "sunlight_per_unit": -5.612474742322523,
+      "sunlight_per_unit_in_clouds": -4.686574783293884,
+      "half_width_by_weather": 0.5931176800752974
+     },
+     "all seas 60 S-60 N": {
+      "change_of_ln_number": 0.15241639495360046,
+      "sunlight_per_unit": -6.017449235389289,
+      "sunlight_per_unit_in_clouds": -4.936988616096912,
+      "half_width_by_weather": 0.5496393908652882
+     },
+     "seas 30-60 N": {
+      "change_of_ln_number": 0.18754278220887685,
+      "sunlight_per_unit": -8.492531586269324,
+      "sunlight_per_unit_in_clouds": -6.619688270491178,
+      "half_width_by_weather": 0.9447955976957912
+     },
+     "seas 30-60 S": {
+      "change_of_ln_number": 0.03690997650622187,
+      "sunlight_per_unit": -4.238644358409276,
+      "sunlight_per_unit_in_clouds": -3.444442281734905,
+      "half_width_by_weather": 2.789473122497076
+     }
+    }
+   }
+  }
+ },
+ "known_cause": {
+  "MIROC6": -26.31772537897884,
+  "MRI-ESM2-0": -25.42030950131224,
+  "UKESM1-0-LL": -11.656021138872243
+ },
+ "part_seen_by_a_satellite": {
+  "MIROC6": 1.116930969864511,
+  "MRI-ESM2-0": 0.7025788789407911,
+  "UKESM1-0-LL": 0.492018487893906
+ },
+ "tropical_seas_part_of_the_globe": 0.3601459332848371
+}

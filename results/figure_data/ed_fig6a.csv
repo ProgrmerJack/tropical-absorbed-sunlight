@@ -1,0 +1,11 @@
+Line,Scatter of the droplets over the places (%),Slope (W m-2 of the place per % of droplets),Correlation
+"MRI-ESM3-4, run 1, weather alone",5.7744,-0.2202,-0.5653
+"MRI-ESM3-4, run 2, weather alone",6.0226,-0.26,-0.6482
+"MRI-ESM3-4, run 3, weather alone",4.9521,-0.1896,-0.4419
+"MRI-ESM3-4, run 4, weather alone",5.2865,-0.2011,-0.5368
+"Satellites, 2003-2005 less other years",4.2593,-0.0893,-0.1923
+"Satellites, 2006-2008 less other years",4.0402,-0.147,-0.299
+"Satellites, 2009-2011 less other years",4.053,-0.103,-0.1958
+"Satellites, 2012-2014 less other years",3.5871,-0.1401,-0.2949
+"Satellites, 2015-2017 less other years",3.8747,-0.0994,-0.1937
+"Satellites, 2019-2021 less 2003-2018",4.9906,-0.1278,-0.3038

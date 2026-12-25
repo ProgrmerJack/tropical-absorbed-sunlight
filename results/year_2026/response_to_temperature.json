@@ -1,0 +1,78 @@
+{
+ "tropics, HadCRUT5": {
+  "years": [
+   2003,
+   2026
+  ],
+  "correlation": 0.6715486948375307,
+  "slope_before_2019": [
+   0.20229904091008252,
+   0.30906709517506303
+  ],
+  "warming_to_2019_2025": 0.3195363505357143,
+  "slope_beside_a_step": 0.07207238818028655,
+  "error_of_left_out_years": {
+   "neither": 0.034885448212366825,
+   "response to temperature": 0.021728544460193556,
+   "step in 2019": 0.011724349444689586,
+   "both": 0.01327318771631577
+  }
+ },
+ "tropics, GISTEMP": {
+  "years": [
+   2003,
+   2025
+  ],
+  "correlation": 0.6745779687822877,
+  "slope_before_2019": [
+   0.21249628567802226,
+   0.3017236010712014
+  ],
+  "warming_to_2019_2025": 0.3395535714285714,
+  "slope_beside_a_step": 0.07883568958102954,
+  "error_of_left_out_years": {
+   "neither": 0.03611467954373278,
+   "response to temperature": 0.023021499131629077,
+   "step in 2019": 0.011527583471188943,
+   "both": 0.013354451720852287
+  }
+ },
+ "beyond_30, HadCRUT5": {
+  "years": [
+   2003,
+   2026
+  ],
+  "correlation": 0.5721133328015284,
+  "slope_before_2019": [
+   0.1308382468768664,
+   0.3422958504894378
+  ],
+  "warming_to_2019_2025": 0.3195363505357143,
+  "slope_beside_a_step": 0.5210197333983718,
+  "error_of_left_out_years": {
+   "neither": 0.02204596023083817,
+   "response to temperature": 0.016052944991455976,
+   "step in 2019": 0.022360664282609133,
+   "both": 0.0175516895483371
+  }
+ },
+ "beyond_30, GISTEMP": {
+  "years": [
+   2003,
+   2025
+  ],
+  "correlation": 0.5629975053082272,
+  "slope_before_2019": [
+   0.14183539767509584,
+   0.335258707317355
+  ],
+  "warming_to_2019_2025": 0.3395535714285714,
+  "slope_beside_a_step": 0.5265427081431915,
+  "error_of_left_out_years": {
+   "neither": 0.022297812229109277,
+   "response to temperature": 0.0166779759536588,
+   "step in 2019": 0.023779765278166932,
+   "both": 0.018067735794997347
+  }
+ }
+}

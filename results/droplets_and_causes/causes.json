@@ -1,0 +1,58 @@
+{
+ "surplus": [
+  0.32606591911764704,
+  0.14800322992179543
+ ],
+ "surplus_in_standard_errors": 3.879659138990301,
+ "candidates": [
+  {
+   "name": "Winds",
+   "value": -0.005064978003932316,
+   "half_width": 0.08074648286072157
+  },
+  {
+   "name": "Storms unresolved by models",
+   "value": 0.07690724936799367,
+   "half_width": 0.16435501160445337
+  },
+  {
+   "name": "Storms shifted into the night",
+   "value": -0.004539287064346836,
+   "half_width": 0.02083444060024892
+  },
+  {
+   "name": "Volcanoes gone quiet",
+   "value": 0.04319648570943926,
+   "half_width": 0.0537131503196174
+  },
+  {
+   "name": "Drier air",
+   "value": 0.06686152782855533,
+   "half_width": 0.0885011358893805
+  },
+  {
+   "name": "Stability of the air",
+   "value": -0.06527645040787673,
+   "half_width": 0.04204703771100473
+  },
+  {
+   "name": "Newest instrument, 2023 only",
+   "value": 0.01,
+   "half_width": 0.015
+  },
+  {
+   "name": "Air cleaner than reported, by Aqua",
+   "value": 0.05264189127893143,
+   "half_width": 0.12515346956922088
+  },
+  {
+   "name": "Air cleaner than reported, by Terra",
+   "value": 0.05777212711399801,
+   "half_width": 0.13477661269892954
+  }
+ ],
+ "all_together": [
+  0.1747264387087638,
+  0.24968086860121072
+ ]
+}

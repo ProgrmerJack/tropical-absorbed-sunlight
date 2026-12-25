@@ -1,0 +1,242 @@
+{
+ "all seas 60 S-60 N": {
+  "sunlight_on_exposure": -0.9156669245788541,
+  "runs": 0.3954174187661897,
+  "turned": 0.6018520315971984,
+  "turned_as_strong": 0.0,
+  "Aqua, man-made": {
+   "droplets_on_exposure": [
+    0.07309760516634174
+   ],
+   "correlation": 0.4589497077307076,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -12.526633704280071,
+   "half_width_runs": 5.4094442337252095,
+   "direct": -8.422453217052627
+  },
+  "Aqua, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.06737219763351747,
+    0.05807546370387692
+   ],
+   "correlation": 0.5063120915991287,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -11.495976494455771,
+   "half_width_runs": 4.974876470283317,
+   "direct": -8.422453217052627
+  },
+  "Terra, man-made": {
+   "droplets_on_exposure": [
+    0.07025276956143231
+   ],
+   "correlation": 0.4653271639182198,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -13.033890767511323,
+   "half_width_runs": 5.628495805000509,
+   "direct": -10.15841834823834
+  },
+  "Terra, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.06587077689420064,
+    0.04444858372744194
+   ],
+   "correlation": 0.501055211985148,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -12.621646650108463,
+   "half_width_runs": 5.33861771074735,
+   "direct": -10.15841834823834
+  }
+ },
+ "tropical sea": {
+  "sunlight_on_exposure": -1.193900658670326,
+  "runs": 0.4852863349342332,
+  "turned": 0.8774266006750694,
+  "turned_as_strong": 0.0,
+  "Aqua, man-made": {
+   "droplets_on_exposure": [
+    0.059746531632727355
+   ],
+   "correlation": 0.2850769321114376,
+   "turned_as_good": 0.030303030303030304,
+   "sunlight_per_ln_N": -19.982760940993973,
+   "half_width_runs": 8.122418518239272,
+   "direct": -10.96486649551612
+  },
+  "Aqua, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.04617617533294198,
+    0.07339078677512557
+   ],
+   "correlation": 0.43785652250468654,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -7.065156199180711,
+   "half_width_runs": 6.042145598440343,
+   "direct": -10.96486649551612
+  },
+  "Terra, man-made": {
+   "droplets_on_exposure": [
+    0.06174338211366489
+   ],
+   "correlation": 0.302959406322587,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -19.336495957938375,
+   "half_width_runs": 7.8597303601033355,
+   "direct": -12.515481682623854
+  },
+  "Terra, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.05162597492894397,
+    0.05471665275455753
+   ],
+   "correlation": 0.39225549174099933,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -9.97920084474278,
+   "half_width_runs": 5.991308091727634,
+   "direct": -12.515481682623854
+  }
+ },
+ "sea 0-60 N": {
+  "sunlight_on_exposure": -0.6835770360443032,
+  "runs": 0.45224480640887393,
+  "turned": 0.7626429802307382,
+  "turned_as_strong": 0.08955223880597014,
+  "Aqua, man-made": {
+   "droplets_on_exposure": [
+    0.05076414831497067
+   ],
+   "correlation": 0.3701822104815583,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -13.465744205989404,
+   "half_width_runs": 8.908744092442582,
+   "direct": -10.098880223761798
+  },
+  "Aqua, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.04494276714549057,
+    0.05661279834987208
+   ],
+   "correlation": 0.45607693607224903,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -11.01773537456901,
+   "half_width_runs": 7.885894754833728,
+   "direct": -10.098880223761798
+  },
+  "Terra, man-made": {
+   "droplets_on_exposure": [
+    0.05660440486844192
+   ],
+   "correlation": 0.4116269878652442,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -12.076392952687156,
+   "half_width_runs": 7.989569141482295,
+   "direct": -10.28203141447884
+  },
+  "Terra, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.0525400870276868,
+    0.0395253977792708
+   ],
+   "correlation": 0.4487518376145242,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -11.544225299144623,
+   "half_width_runs": 7.531871256563095,
+   "direct": -10.28203141447884
+  }
+ },
+ "sea 0-60 S": {
+  "sunlight_on_exposure": -1.2855680817297948,
+  "runs": 0.6574405227363764,
+  "turned": 1.01152585795779,
+  "turned_as_strong": 0.0,
+  "Aqua, man-made": {
+   "droplets_on_exposure": [
+    0.0601771224732215
+   ],
+   "correlation": 0.26069664893841527,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -21.36307003216822,
+   "half_width_runs": 10.925090727442706,
+   "direct": -5.296513320964433
+  },
+  "Aqua, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.06315482028798589,
+    0.009037206870154173
+   ],
+   "correlation": 0.2589994714623413,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -22.34969664124456,
+   "half_width_runs": 10.588104428109874,
+   "direct": -5.296513320964433
+  },
+  "Terra, man-made": {
+   "droplets_on_exposure": [
+    0.061708583285948915
+   ],
+   "correlation": 0.2570832907502379,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -20.832889255821236,
+   "half_width_runs": 10.653955863642008,
+   "direct": -8.919831697285233
+  },
+  "Terra, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.07124531739406328,
+    0.028943648537251867
+   ],
+   "correlation": 0.2823895336726359,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -21.073026941436815,
+   "half_width_runs": 10.771306402362748,
+   "direct": -8.919831697285233
+  }
+ },
+ "without the northern Pacific": {
+  "sunlight_on_exposure": -0.6732753980265433,
+  "runs": 0.42306188786194443,
+  "turned": 0.7210030713300791,
+  "turned_as_strong": 0.08955223880597014,
+  "Aqua, man-made": {
+   "droplets_on_exposure": [
+    0.08482303132594084
+   ],
+   "correlation": 0.557243845669333,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -7.937412604831541,
+   "half_width_runs": 4.987582750211881,
+   "direct": -5.932502294235918
+  },
+  "Aqua, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.08318368746524678,
+    0.05341859587479041
+   ],
+   "correlation": 0.5864082181016574,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -6.378460698877561,
+   "half_width_runs": 4.6556402775429016,
+   "direct": -5.932502294235918
+  },
+  "Terra, man-made": {
+   "droplets_on_exposure": [
+    0.08459019958418315
+   ],
+   "correlation": 0.5927888192223773,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -7.959260071924855,
+   "half_width_runs": 5.0013109076651165,
+   "direct": -7.964569819529251
+  },
+  "Terra, man-made and volcanoes": {
+   "droplets_on_exposure": [
+    0.08322132559344582,
+    0.044605240101213625
+   ],
+   "correlation": 0.6195231606247033,
+   "turned_as_good": 0.0,
+   "sunlight_per_ln_N": -6.7451238761366366,
+   "half_width_runs": 4.747787596021824,
+   "direct": -7.964569819529251
+  }
+ }
+}

@@ -1,0 +1,9 @@
+Method,Years,"Absorbed sunlight not explained, globe (W m-2)",90 % half-width (W m-2)
+Relation learned from eight models,2019-2025,0.4333,0.3286
+Relation learned from 35 other models,2019-2025,0.5045,0.2994
+ECMWF model over the observed ocean,2019-2023,0.3392,0.2198
+"E3SM version 3, the same",2019-2022,0.3562,0.3228
+"CAM6, the same",2019-2020,0.5793,0.3224
+"Eight new models, with real emissions",2019-2021,0.5232,0.2129
+"Coupled model, ocean tied to the real one",2019-2025,0.2411,0.1545
+"Clouds over the sea, seen by MISR",2019-2021,0.2902,0.1563

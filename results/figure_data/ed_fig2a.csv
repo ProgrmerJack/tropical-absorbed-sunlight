@@ -1,0 +1,8 @@
+Estimate,Rise of absorbed sunlight 2003-2018 (W m-2 per decade),90 % half-width (W m-2 per decade)
+"Satellites, all",0.5804,
+"Warming ocean alone, by the relation",0.1917,
+"Warming ocean alone, four models with fixed emissions",0.3162,
+Changed emissions: runs with and without,0.3317,0.0288
+Changed emissions: satellites minus runs with fixed emissions,0.2642,0.1506
+"Changed emissions: satellites minus forecasts, lowest way",0.3352,0.2307
+"Changed emissions: satellites minus forecasts, highest way",0.378,0.2307

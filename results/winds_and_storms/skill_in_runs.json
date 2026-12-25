@@ -1,0 +1,131 @@
+{
+ "tropics": {
+  "penalty": 0.021544346900318832,
+  "correlation_months": 0.7758367670743683,
+  "correlation_twelve_months": 0.8326627874453563,
+  "slope_twelve_months": 1.0120022519454375,
+  "share_of_variance": 0.6932261300528604,
+  "windows": {
+   "line": {
+    "2019-2021": {
+     "stray_of_a_run": 0.08707681589679528,
+     "stray_without_winds": 0.057722075803120595,
+     "correlation": 0.7576201146240714
+    },
+    "2022-2023": {
+     "stray_of_a_run": 0.10517590599291762,
+     "stray_without_winds": 0.045688750829627305,
+     "correlation": 0.9158567197367047
+    },
+    "2019-2023": {
+     "stray_of_a_run": 0.08317184774558631,
+     "stray_without_winds": 0.04908600781806782,
+     "correlation": 0.8233380318928352
+    }
+   },
+   "no_line": {
+    "2019-2021": {
+     "stray_of_a_run": 0.06281302577178448,
+     "stray_without_winds": 0.042425002941382337,
+     "correlation": 0.7931630447008018
+    },
+    "2022-2023": {
+     "stray_of_a_run": 0.04592550679574092,
+     "stray_without_winds": 0.020599683382993672,
+     "correlation": 0.9096132681257998
+    },
+    "2019-2023": {
+     "stray_of_a_run": 0.037043670560960966,
+     "stray_without_winds": 0.028485372197945377,
+     "correlation": 0.72882874401994
+    }
+   }
+  }
+ },
+ "beyond_30": {
+  "penalty": 0.1,
+  "correlation_months": 0.5230232538372082,
+  "correlation_twelve_months": 0.6315056827551374,
+  "slope_twelve_months": 1.0942632211988523,
+  "share_of_variance": 0.39581405723708885,
+  "windows": {
+   "line": {
+    "2019-2021": {
+     "stray_of_a_run": 0.1276751475630115,
+     "stray_without_winds": 0.09041353390055698,
+     "correlation": 0.7899630034655293
+    },
+    "2022-2023": {
+     "stray_of_a_run": 0.09184917545719305,
+     "stray_without_winds": 0.08460333525490323,
+     "correlation": 0.38946627809453205
+    },
+    "2019-2023": {
+     "stray_of_a_run": 0.09464902118550418,
+     "stray_without_winds": 0.07674738732126823,
+     "correlation": 0.6719334602721008
+    }
+   },
+   "no_line": {
+    "2019-2021": {
+     "stray_of_a_run": 0.11712692529911312,
+     "stray_without_winds": 0.08196116259359605,
+     "correlation": 0.8119919020197469
+    },
+    "2022-2023": {
+     "stray_of_a_run": 0.05679145318995686,
+     "stray_without_winds": 0.05503569037811706,
+     "correlation": 0.4961136775791578
+    },
+    "2019-2023": {
+     "stray_of_a_run": 0.07363533492045733,
+     "stray_without_winds": 0.05898201450707189,
+     "correlation": 0.6168135373597395
+    }
+   }
+  }
+ },
+ "globe": {
+  "penalty": 0.021544346900318832,
+  "correlation_months": 0.5910967724801299,
+  "correlation_twelve_months": 0.7101896191321184,
+  "slope_twelve_months": 1.0234545441034435,
+  "share_of_variance": 0.5040798580177708,
+  "windows": {
+   "line": {
+    "2019-2021": {
+     "stray_of_a_run": 0.17935384168663993,
+     "stray_without_winds": 0.13477738108643394,
+     "correlation": 0.6868535128121306
+    },
+    "2022-2023": {
+     "stray_of_a_run": 0.152755313569471,
+     "stray_without_winds": 0.10179735262430416,
+     "correlation": 0.7707175130887808
+    },
+    "2019-2023": {
+     "stray_of_a_run": 0.15083932582899,
+     "stray_without_winds": 0.10927601576208656,
+     "correlation": 0.7143370824371229
+    }
+   },
+   "no_line": {
+    "2019-2021": {
+     "stray_of_a_run": 0.1564145523069714,
+     "stray_without_winds": 0.11432349742257905,
+     "correlation": 0.7988212474559317
+    },
+    "2022-2023": {
+     "stray_of_a_run": 0.053136985190707954,
+     "stray_without_winds": 0.054814670865138686,
+     "correlation": 0.5431406191366764
+    },
+    "2019-2023": {
+     "stray_of_a_run": 0.10230318942640203,
+     "stray_without_winds": 0.07737626467735333,
+     "correlation": 0.7065590637617148
+    }
+   }
+  }
+ }
+}

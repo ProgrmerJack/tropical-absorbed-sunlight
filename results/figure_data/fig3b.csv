@@ -1,0 +1,10 @@
+Region,Period,Calculated with the surplus (W m-2 of the global mean),90 % half-width (W m-2),Calculated without the surplus (W m-2 of the global mean),Measured (W m-2 of the global mean)
+Tropics,January to July 2026,0.9166,0.3915,0.5823,0.9244
+Tropics,August and September 2026,1.3245,0.6026,0.9902,0.6857
+Tropics,October 2026,1.6282,0.6963,1.2939,
+Beyond 30 degrees,January to July 2026,0.7461,0.3346,0.6518,0.7807
+Beyond 30 degrees,August and September 2026,0.8319,0.4081,0.7377,1.0098
+Beyond 30 degrees,October 2026,0.9398,0.5431,0.8456,
+Globe,January to July 2026,1.6627,0.5227,1.2341,1.7051
+Globe,August and September 2026,2.1565,0.7243,1.7279,1.6955
+Globe,October 2026,2.5681,0.8984,2.1395,

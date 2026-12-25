@@ -1,0 +1,68 @@
+{
+ "deserts, clouds below 15 %": {
+  "cells": 155,
+  "CERES Terra": {
+   "change": 0.5329996322516974,
+   "half_width": 0.43639835600158955,
+   "raw": 0.5053128383107082,
+   "later_mean": -0.02768679394098931,
+   "n_later": 19
+  },
+  "CERES Terra, cloud-free": {
+   "change": 0.6113089296013354,
+   "half_width": 0.2912889507345581,
+   "raw": 0.7646764522832731,
+   "later_mean": 0.15336752268193765,
+   "n_later": 19
+  }
+ },
+ "deserts, all": {
+  "cells": 593,
+  "CERES Terra": {
+   "change": 0.042837746138331564,
+   "half_width": 0.34719002110087477,
+   "raw": 0.043061187061332246,
+   "later_mean": 0.00022344092300068046,
+   "n_later": 19
+  },
+  "CERES Terra, cloud-free": {
+   "change": 0.48373541950036436,
+   "half_width": 0.2091018004355144,
+   "raw": 0.6339275721948232,
+   "later_mean": 0.15019215269445887,
+   "n_later": 19
+  }
+ },
+ "Antarctic plateau, December and January": {
+  "cells": 560,
+  "EBAF": {
+   "change": -0.3185169364914584,
+   "half_width": 0.5312712509553352,
+   "raw": -0.1239767028330008,
+   "later_mean": 0.19454023365845763,
+   "n_later": 19
+  }
+ },
+ "share of the early gap": {
+  "SeaWiFS": [
+   0.15864295045977084,
+   0.18250749622062
+  ],
+  "deserts, all sky": {
+   "error_per_cent": [
+    0.16573147999371574,
+    0.16050765136092313
+   ],
+   "share_of_the_gap": 0.22588801873668446,
+   "highest_share": 0.4446560847635626
+  },
+  "deserts, without clouds": {
+   "error_per_cent": [
+    0.23900326484061069,
+    0.1484940099823582
+   ],
+   "share_of_the_gap": 0.325755698123807,
+   "highest_share": 0.5281494600720635
+  }
+ }
+}

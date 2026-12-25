@@ -1,0 +1,21 @@
+{
+ "60S-60N": {
+  "later_look_15_minutes": 0.0022248298808086775,
+  "scatter_of_years": 0.035313204207016606,
+  "share_of_area": 1.0,
+  "months": 243
+ },
+ "ocean": {
+  "later_look_15_minutes": -0.10038719108210094,
+  "scatter_of_years": 0.03608189529720894,
+  "share_of_area": 0.7223064323744365,
+  "months": 243
+ },
+ "land": {
+  "later_look_15_minutes": 0.2898567601729602,
+  "scatter_of_years": 0.03526860776255762,
+  "share_of_area": 0.24233196844925597,
+  "months": 243
+ },
+ "globe_if_zero_elsewhere": 0.0019267591958790193
+}

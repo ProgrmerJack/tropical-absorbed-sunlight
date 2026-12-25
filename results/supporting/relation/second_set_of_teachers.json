@@ -1,0 +1,210 @@
+{
+ "other models": {
+  "models": [
+   "CESM2-FV2",
+   "BCC-ESM1",
+   "CESM2-WACCM-FV2",
+   "ACCESS-ESM1-5",
+   "CMCC-CM2-SR5",
+   "CNRM-CM6-1-HR",
+   "CESM2-WACCM",
+   "CNRM-ESM2-1",
+   "E3SM-1-0",
+   "EC-Earth3-AerChem",
+   "EC-Earth3",
+   "FGOALS-g3",
+   "FGOALS-f3-L",
+   "EC-Earth3-Veg",
+   "GISS-E2-2-G",
+   "GISS-E2-1-G",
+   "IITM-ESM",
+   "GFDL-CM4",
+   "INM-CM4-8",
+   "HadGEM3-GC31-MM",
+   "INM-CM5-0",
+   "KACE-1-0-G",
+   "KIOST-ESM",
+   "MIROC-ES2L",
+   "MPI-ESM-1-2-HAM",
+   "MPI-ESM1-2-HR",
+   "MPI-ESM1-2-LR",
+   "NESM3",
+   "NorCPM1",
+   "NorESM2-LM",
+   "SAM0-UNICON",
+   "UKESM1-0-LL",
+   "CIESM",
+   "CAMS-CSM1-0",
+   "BCC-CSM2-MR"
+  ],
+  "penalty": 1.0,
+  "months": 356,
+  "left_out_years": {
+   "correlation": 0.7568666469310456,
+   "without_trends": 0.7387196765272136
+  },
+  "eight_teachers": {
+   "1870-1978": {
+    "correlation": 0.893220358724909,
+    "without_trends": 0.827958127977453,
+    "slope": 1.0929925968353977,
+    "error": 0.10054328232840748
+   },
+   "1870-2014": {
+    "correlation": 0.8799065903807645,
+    "without_trends": 0.79810988266035,
+    "slope": 0.9029034400212214,
+    "error": 0.11354507986609827
+   },
+   "1920-1978": {
+    "correlation": 0.8831751968045013,
+    "without_trends": 0.8435754130384852,
+    "slope": 1.058444763097471,
+    "error": 0.10451384898944303
+   }
+  },
+  "satellites_2003_2018": {
+   "correlation": 0.7127097396007377,
+   "strength": 1.7415198563473029
+  },
+  "paper_2003_2018": 0.753247191608209,
+  "close_enough": true,
+  "windows": {
+   "2019-2021": {
+    "ocean": 0.08243679452873683,
+    "rest": 0.4113826499157076,
+    "half_width": 0.2997358167934587,
+    "error_of_the_relation": 0.23182225921779348,
+    "teachers_as_far": 0.0010162601626016261,
+    "largest_teacher": 0.4476092206409324
+   },
+   "2022-2025": {
+    "ocean": 0.4102645371402122,
+    "rest": 0.5744167128597878,
+    "half_width": 0.3456202296693482,
+    "error_of_the_relation": 0.22771329156791223,
+    "teachers_as_far": 0.0,
+    "largest_teacher": 0.45749084826699243
+   },
+   "2019-2025": {
+    "ocean": 0.2697669331638656,
+    "rest": 0.5045449715980391,
+    "half_width": 0.29939552049452445,
+    "error_of_the_relation": 0.19167075335634073,
+    "teachers_as_far": 0.0,
+    "largest_teacher": 0.3770655593071294
+   },
+   "2019": {
+    "ocean": 0.13877249119708074,
+    "rest": 0.6800275088029192,
+    "half_width": 0.38484273762608656,
+    "error_of_the_relation": 0.34525922537064946,
+    "teachers_as_far": 0.0010162601626016261,
+    "largest_teacher": 0.7929506283995873
+   },
+   "2020": {
+    "ocean": -0.09090814449283595,
+    "rest": 0.35049981115950263,
+    "half_width": 0.3961926760558984,
+    "error_of_the_relation": 0.34766166967374196,
+    "teachers_as_far": 0.041666666666666664,
+    "largest_teacher": 0.8327729412779389
+   },
+   "2021": {
+    "ocean": 0.19944603688196574,
+    "rest": 0.20362062978470097,
+    "half_width": 0.40994230013256155,
+    "error_of_the_relation": 0.3520691543404153,
+    "teachers_as_far": 0.15853658536585366,
+    "largest_teacher": 0.832141481680984
+   },
+   "2022": {
+    "ocean": 0.2765295307894719,
+    "rest": 0.19941213587719483,
+    "half_width": 0.42269103439680333,
+    "error_of_the_relation": 0.3546374353610171,
+    "teachers_as_far": 0.15853658536585366,
+    "largest_teacher": 0.8625056132020301
+   },
+   "2023": {
+    "ocean": 0.6346172055686451,
+    "rest": 0.8778661277646882,
+    "half_width": 0.43653710306581955,
+    "error_of_the_relation": 0.35786120543179584,
+    "teachers_as_far": 0.0,
+    "largest_teacher": 0.8738863477725677
+   },
+   "2024": {
+    "ocean": 0.26397366946097617,
+    "rest": 0.5541013305390238,
+    "half_width": 0.45063587337533306,
+    "error_of_the_relation": 0.3607945265282571,
+    "teachers_as_far": 0.003048780487804878,
+    "largest_teacher": 0.8870727159424366
+   },
+   "2025": {
+    "ocean": 0.46593774274175553,
+    "rest": 0.6662872572582444,
+    "half_width": 0.46409755712680406,
+    "error_of_the_relation": 0.3623348486290922,
+    "teachers_as_far": 0.0020325203252032522,
+    "largest_teacher": 0.8636860621917585
+   }
+  },
+  "scatter_2003_2018": 0.19328371532928096
+ },
+ "without relatives": {
+  "models": [
+   "BCC-ESM1",
+   "EC-Earth3-AerChem",
+   "EC-Earth3",
+   "FGOALS-f3-L",
+   "EC-Earth3-Veg",
+   "GISS-E2-2-G",
+   "GISS-E2-1-G",
+   "IITM-ESM",
+   "GFDL-CM4",
+   "INM-CM4-8",
+   "INM-CM5-0",
+   "KIOST-ESM",
+   "MPI-ESM-1-2-HAM",
+   "MPI-ESM1-2-HR",
+   "MPI-ESM1-2-LR",
+   "NESM3",
+   "CAMS-CSM1-0",
+   "BCC-CSM2-MR"
+  ],
+  "penalty": 1.0,
+  "months": 356,
+  "left_out_years": {
+   "correlation": 0.6434612692312675,
+   "without_trends": 0.6447480689879479
+  },
+  "eight_teachers": {
+   "1870-1978": {
+    "correlation": 0.8079423961683452,
+    "without_trends": 0.703512015113121,
+    "slope": 0.9957105849320925,
+    "error": 0.12992933817877075
+   },
+   "1870-2014": {
+    "correlation": 0.8265151467107055,
+    "without_trends": 0.6894563801557028,
+    "slope": 0.9350728154106046,
+    "error": 0.13261202307346684
+   },
+   "1920-1978": {
+    "correlation": 0.8080170858487833,
+    "without_trends": 0.7187977614399111,
+    "slope": 0.957251418585683,
+    "error": 0.13081929051677443
+   }
+  },
+  "satellites_2003_2018": {
+   "correlation": 0.42653982501142224,
+   "strength": 0.9725780790383846
+  },
+  "paper_2003_2018": 0.5437486990846125,
+  "close_enough": false
+ }
+}

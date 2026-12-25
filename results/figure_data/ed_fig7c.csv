@@ -1,0 +1,17 @@
+Group,Model,"Reflected sunlight 30 S-30 N, March 2000-April 2002 minus 2003-2009 (W m-2)"
+CERES,,0.5577
+Models given the observed ocean only,CMAM,-0.1974
+Models given the observed ocean only,EMAC,0.0808
+Models given the observed ocean only,MRI-ESM1r1,0.0323
+Models given the observed ocean only,GRIMs-CCM,0.0825
+Models given the observed ocean only,UMUKCA-UCAM,-0.1134
+Models given the observed ocean only,mean,-0.0231
+Models given the observed ocean only,90 % half-width of the mean,0.1202
+Models given the observed ocean and winds,CMAM,0.1678
+Models given the observed ocean and winds,CHASER-MIROC-ESM,0.123
+Models given the observed ocean and winds,EMAC,0.5108
+Models given the observed ocean and winds,MRI-ESM1r1,0.3473
+Models given the observed ocean and winds,GRIMs-CCM,0.3457
+Models given the observed ocean and winds,UMUKCA-UCAM,0.3528
+Models given the observed ocean and winds,mean,0.3079
+Models given the observed ocean and winds,90 % half-width of the mean,0.1163

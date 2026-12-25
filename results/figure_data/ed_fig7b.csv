@@ -1,0 +1,74 @@
+Group,Run,Largest departure over 24 months (W m-2),Largest departure over 9 months (W m-2)
+Planet minus eight models,,0.7192,1.0589
+New models,ACCESS-ESM1-6 amip r10i1p1f1,0.173,0.3658
+New models,ACCESS-ESM1-6 amip r1i1p1f1,0.2598,0.5249
+New models,ACCESS-ESM1-6 amip r2i1p1f1,0.2529,0.4126
+New models,ACCESS-ESM1-6 amip r3i1p1f1,0.1967,0.4229
+New models,ACCESS-ESM1-6 amip r4i1p1f1,0.4109,0.5657
+New models,ACCESS-ESM1-6 amip r5i1p1f1,0.2932,0.4993
+New models,ACCESS-ESM1-6 amip r6i1p1f1,0.2635,0.3939
+New models,ACCESS-ESM1-6 amip r7i1p1f1,0.2452,0.4341
+New models,ACCESS-ESM1-6 amip r8i1p1f1,0.3718,0.5808
+New models,ACCESS-ESM1-6 amip r9i1p1f1,0.2694,0.4169
+New models,CanESM5-1 amip r1i1p2f1,0.4439,0.6377
+New models,CanESM5-1 amip r2i1p2f1,0.3996,0.707
+New models,CanESM5-1 amip r3i1p2f1,0.3245,0.5375
+New models,ICON-XPP-1-1 amip r1i1p1f1,0.5255,0.9708
+New models,MRI-ESM3-4 amip r1i1p1f1,0.3772,0.6084
+New models,UKCM2-0-LL amip r1i1p1f1,0.3139,0.4874
+New models,UKCM2-0-LL amip r2i1p1f1,0.2998,0.5297
+New models,UKCM2-0-LL amip r3i1p1f1,0.2931,0.5519
+New models,UKCM2-0-LL amip r4i1p1f1,0.3534,0.6034
+New models,UKCM2-0-LL amip r5i1p1f1,0.3329,0.602
+New models,UKCM2a-0-HH amip r1i1p1f1,0.2432,0.5121
+New models,UKESM1-3-LL amip r1i1p1f1,0.391,0.628
+New models,UKESM1-3-LL amip r2i1p1f1,0.3693,0.7413
+New models,GFDL-CM4 ceresmip-amip r1i1p1f1,0.4622,0.7716
+New models,GFDL-CM4 ceresmip-amip r2i1p1f1,0.392,0.6264
+New models,GFDL-CM4 ceresmip-amip r3i1p1f1,0.263,0.4654
+New models,GFDL-CM4 ceresmip-amip r4i1p1f1,0.3057,0.4525
+New models,GFDL-CM4 ceresmip-amip r5i1p1f1,0.3513,0.7118
+Older models,CESM2 r1i1p1f1,0.5684,0.8059
+Older models,CESM2-FV2 r1i1p1f1,0.5221,0.8808
+Older models,ACCESS-ESM1-5 r1i1p1f1,0.3167,0.5987
+Older models,CAMS-CSM1-0 r1i1p1f1,0.357,0.6251
+Older models,BCC-ESM1 r1i1p1f1,0.5054,0.6721
+Older models,CMCC-CM2-SR5 r1i1p1f1,0.4395,0.9431
+Older models,CESM2-WACCM-FV2 r1i1p1f1,0.7383,1.0511
+Older models,CNRM-CM6-1-HR r1i1p1f2,0.3892,0.7307
+Older models,CanESM5 r1i1p1f1,0.3034,0.5043
+Older models,CNRM-ESM2-1 r1i1p1f2,0.3519,0.5595
+Older models,CNRM-CM6-1 r1i1p1f2,0.3845,0.7659
+Older models,E3SM-1-0 r1i1p1f1,0.3911,0.7295
+Older models,CIESM r1i1p1f1,0.5241,0.7908
+Older models,BCC-CSM2-MR r2i1p1f1,0.3854,0.5994
+Older models,FGOALS-f3-L r1i1p1f1,0.3872,0.8195
+Older models,CESM2-WACCM r1i1p1f1,0.6574,0.8846
+Older models,FGOALS-g3 r1i1p1f1,0.353,0.5379
+Older models,GFDL-AM4 r1i1p1f1,0.223,0.4691
+Older models,EC-Earth3 r3i1p1f1,0.2807,0.4961
+Older models,EC-Earth3-Veg r4i1p1f1,0.2573,0.5346
+Older models,GISS-E2-1-G r1i1p1f1,0.5894,0.8955
+Older models,GFDL-CM4 r1i1p1f1,0.2172,0.4708
+Older models,EC-Earth3-AerChem r1i1p1f1,0.3558,0.6418
+Older models,GISS-E2-2-G r1i1p3f1,0.4701,0.6065
+Older models,IITM-ESM r1i1p1f1,0.714,1.4047
+Older models,HadGEM3-GC31-LL r1i1p1f3,0.2635,0.7966
+Older models,IPSL-CM6A-LR r1i1p1f1,0.3781,0.7649
+Older models,INM-CM5-0 r1i1p1f1,0.4265,0.5791
+Older models,MIROC-ES2L r2i1p1f2,0.4572,0.8114
+Older models,INM-CM4-8 r1i1p1f1,0.3419,0.621
+Older models,KIOST-ESM r1i1p1f1,0.5568,0.8036
+Older models,KACE-1-0-G r1i1p1f1,0.3586,0.6225
+Older models,MPI-ESM-1-2-HAM r1i1p1f1,0.4401,0.8941
+Older models,MPI-ESM1-2-LR r1i1p1f1,0.6598,0.8031
+Older models,MPI-ESM1-2-HR r1i1p1f1,0.5707,0.8453
+Older models,HadGEM3-GC31-MM r1i1p1f3,0.2668,0.7117
+Older models,MRI-ESM2-0 r1i1p1f1,0.416,0.7323
+Older models,MIROC6 r1i1p1f1,0.3834,0.6708
+Older models,NorCPM1 r1i1p1f1,0.3927,0.748
+Older models,UKESM1-0-LL r1i1p1f4,0.2811,0.5699
+Older models,NorESM2-LM r1i1p1f1,0.8004,1.3515
+Older models,NESM3 r1i1p1f1,0.5984,0.8127
+Older models,TaiESM1 r1i1p1f1,0.3403,0.7209
+Older models,SAM0-UNICON r1i1p1f1,0.2475,0.5181

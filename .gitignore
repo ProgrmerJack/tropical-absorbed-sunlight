@@ -1,0 +1,10 @@
+/data/raw
+/data/extract
+/data/downloads
+/data/learned_models
+/work/
+__pycache__/
+*.pyc
+.env
+.venv/
+/again/

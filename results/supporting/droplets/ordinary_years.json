@@ -1,0 +1,780 @@
+{
+ "satellites": {
+  "Aqua, weather left in, no line, tropical seas": {
+   "2019-2021": {
+    "slope": -12.99578658760329,
+    "scatter_ln_N": 0.049905562514664034,
+    "scatter_sunlight": 2.3656796653527112,
+    "correlation": -0.27415463279901464
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -15.326334828203901,
+     "scatter_ln_N": 0.0425927745028919,
+     "scatter_sunlight": 2.456712672965743,
+     "correlation": -0.2657173264407261
+    },
+    {
+     "slope": -15.908881802461966,
+     "scatter_ln_N": 0.04040235337182544,
+     "scatter_sunlight": 2.058480086415405,
+     "correlation": -0.31224798752022637
+    },
+    {
+     "slope": -13.975780261924605,
+     "scatter_ln_N": 0.040530481938855216,
+     "scatter_sunlight": 2.395154836477615,
+     "correlation": -0.23649623851474066
+    },
+    {
+     "slope": -29.290690671609294,
+     "scatter_ln_N": 0.035871371158340125,
+     "scatter_sunlight": 2.9501390019899056,
+     "correlation": -0.35615177313906876
+    },
+    {
+     "slope": -12.273346951821466,
+     "scatter_ln_N": 0.038746698701899056,
+     "scatter_sunlight": 2.3102021121624428,
+     "correlation": -0.2058485159815571
+    }
+   ]
+  },
+  "Aqua, weather left in, no line, all seas 60 S-60 N": {
+   "2019-2021": {
+    "slope": -13.439178789113942,
+    "scatter_ln_N": 0.04966276388956685,
+    "scatter_sunlight": 2.092207570617219,
+    "correlation": -0.3190059975151242
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -10.779233680642712,
+     "scatter_ln_N": 0.04439297909816448,
+     "scatter_sunlight": 2.1581256656542798,
+     "correlation": -0.221730505824798
+    },
+    {
+     "slope": -13.011298985707885,
+     "scatter_ln_N": 0.039320460363863885,
+     "scatter_sunlight": 1.8626393016048421,
+     "correlation": -0.2746695324259011
+    },
+    {
+     "slope": -10.449894326516848,
+     "scatter_ln_N": 0.03700467891536592,
+     "scatter_sunlight": 2.142289066689701,
+     "correlation": -0.18050551172806364
+    },
+    {
+     "slope": -22.286600502894615,
+     "scatter_ln_N": 0.036386152859721924,
+     "scatter_sunlight": 2.527090084940468,
+     "correlation": -0.3208922615993653
+    },
+    {
+     "slope": -8.260300970620152,
+     "scatter_ln_N": 0.03880875066144827,
+     "scatter_sunlight": 2.0325783665810793,
+     "correlation": -0.1577169008723331
+    }
+   ]
+  },
+  "Aqua, weather left in, line off, tropical seas": {
+   "2019-2021": {
+    "slope": -15.332014049224577,
+    "scatter_ln_N": 0.05935254183547212,
+    "scatter_sunlight": 3.097894681513441,
+    "correlation": -0.2937459464677736
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -10.615347160998015,
+     "scatter_ln_N": 0.02752908745215465,
+     "scatter_sunlight": 1.628761881622603,
+     "correlation": -0.1794189952671105
+    },
+    {
+     "slope": -17.192016350239598,
+     "scatter_ln_N": 0.0338578827191406,
+     "scatter_sunlight": 2.0542873995884547,
+     "correlation": -0.2833514304807457
+    },
+    {
+     "slope": -13.60211451863849,
+     "scatter_ln_N": 0.04051921567809932,
+     "scatter_sunlight": 2.3590730061534484,
+     "correlation": -0.23362863735937694
+    },
+    {
+     "slope": -27.30329273030091,
+     "scatter_ln_N": 0.0331538746062492,
+     "scatter_sunlight": 2.7380718111579587,
+     "correlation": -0.330601242753852
+    },
+    {
+     "slope": -13.221184638610145,
+     "scatter_ln_N": 0.02576687188141557,
+     "scatter_sunlight": 2.0585099794513204,
+     "correlation": -0.16549279532490277
+    }
+   ]
+  },
+  "Aqua, weather left in, line off, all seas 60 S-60 N": {
+   "2019-2021": {
+    "slope": -16.260527743545488,
+    "scatter_ln_N": 0.05091817338135815,
+    "scatter_sunlight": 2.7267070163312463,
+    "correlation": -0.30364698735848794
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -9.142530472077917,
+     "scatter_ln_N": 0.025005279248035046,
+     "scatter_sunlight": 1.4557832389052183,
+     "correlation": -0.1570367904908007
+    },
+    {
+     "slope": -15.123089216093026,
+     "scatter_ln_N": 0.03105735365101947,
+     "scatter_sunlight": 1.8170340153598514,
+     "correlation": -0.25848890340509245
+    },
+    {
+     "slope": -10.132400863688206,
+     "scatter_ln_N": 0.03721418597009314,
+     "scatter_sunlight": 2.118956063934123,
+     "correlation": -0.1779503862693342
+    },
+    {
+     "slope": -22.646126431227447,
+     "scatter_ln_N": 0.03247580915509146,
+     "scatter_sunlight": 2.3637432449488864,
+     "correlation": -0.31113839527800286
+    },
+    {
+     "slope": -10.54414078216735,
+     "scatter_ln_N": 0.024629441668474313,
+     "scatter_sunlight": 1.7772064100417035,
+     "correlation": -0.14612613305422298
+    }
+   ]
+  },
+  "Aqua, winds taken out, no line, tropical seas": {
+   "2019-2021": {
+    "slope": -12.777041382765535,
+    "scatter_ln_N": 0.049905562514664034,
+    "scatter_sunlight": 2.098628922785539,
+    "correlation": -0.3038390591861755
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -8.929580376297675,
+     "scatter_ln_N": 0.0425927745028919,
+     "scatter_sunlight": 1.977592314541192,
+     "correlation": -0.19232255332734466
+    },
+    {
+     "slope": -14.699304852580006,
+     "scatter_ln_N": 0.04040235337182544,
+     "scatter_sunlight": 1.986423754271574,
+     "correlation": -0.29897271803009917
+    },
+    {
+     "slope": -10.296435641573611,
+     "scatter_ln_N": 0.040530481938855216,
+     "scatter_sunlight": 2.1308622678868523,
+     "correlation": -0.19584536508745579
+    },
+    {
+     "slope": -14.008352602440164,
+     "scatter_ln_N": 0.035871371158340125,
+     "scatter_sunlight": 1.704037319968481,
+     "correlation": -0.29488721263940715
+    },
+    {
+     "slope": -9.943789004331213,
+     "scatter_ln_N": 0.038746698701899056,
+     "scatter_sunlight": 1.988865122727794,
+     "correlation": -0.19372303938722685
+    }
+   ]
+  },
+  "Aqua, winds taken out, no line, all seas 60 S-60 N": {
+   "2019-2021": {
+    "slope": -13.197279175180599,
+    "scatter_ln_N": 0.04966276388956685,
+    "scatter_sunlight": 1.8918795078025394,
+    "correlation": -0.34643504354194804
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -7.18908338116319,
+     "scatter_ln_N": 0.04439297909816448,
+     "scatter_sunlight": 1.8152508279080946,
+     "correlation": -0.17581307407677835
+    },
+    {
+     "slope": -11.336179398440006,
+     "scatter_ln_N": 0.039320460363863885,
+     "scatter_sunlight": 1.7645814075356132,
+     "correlation": -0.2526059669508414
+    },
+    {
+     "slope": -10.096247402638296,
+     "scatter_ln_N": 0.03700467891536592,
+     "scatter_sunlight": 1.9434381694808063,
+     "correlation": -0.19224094661294922
+    },
+    {
+     "slope": -11.757083174919304,
+     "scatter_ln_N": 0.036386152859721924,
+     "scatter_sunlight": 1.679763049548218,
+     "correlation": -0.2546758161528415
+    },
+    {
+     "slope": -6.488551684296692,
+     "scatter_ln_N": 0.03880875066144827,
+     "scatter_sunlight": 1.7959820080894398,
+     "correlation": -0.1402088569571296
+    }
+   ]
+  },
+  "Aqua, winds taken out, line off, tropical seas": {
+   "2019-2021": {
+    "slope": -14.404631428056064,
+    "scatter_ln_N": 0.05935254183547212,
+    "scatter_sunlight": 2.6174699739069225,
+    "correlation": -0.3266327782099157
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -8.49598913068034,
+     "scatter_ln_N": 0.02752908745215465,
+     "scatter_sunlight": 1.4666407088091498,
+     "correlation": -0.1594711140678487
+    },
+    {
+     "slope": -17.116199079165963,
+     "scatter_ln_N": 0.0338578827191406,
+     "scatter_sunlight": 1.7676977291458356,
+     "correlation": -0.3278378715233689
+    },
+    {
+     "slope": -10.336501899699996,
+     "scatter_ln_N": 0.04051921567809932,
+     "scatter_sunlight": 2.136383420230596,
+     "correlation": -0.19604484188789498
+    },
+    {
+     "slope": -16.826341370097197,
+     "scatter_ln_N": 0.0331538746062492,
+     "scatter_sunlight": 1.6108642811291938,
+     "correlation": -0.3463100016564368
+    },
+    {
+     "slope": -8.90504975983496,
+     "scatter_ln_N": 0.02576687188141557,
+     "scatter_sunlight": 1.6126554790690846,
+     "correlation": -0.14228412654620587
+    }
+   ]
+  },
+  "Aqua, winds taken out, line off, all seas 60 S-60 N": {
+   "2019-2021": {
+    "slope": -15.913618167376573,
+    "scatter_ln_N": 0.05091817338135815,
+    "scatter_sunlight": 2.3594432539268415,
+    "correlation": -0.34342524136685004
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -7.574467851327577,
+     "scatter_ln_N": 0.025005279248035046,
+     "scatter_sunlight": 1.3387524736030572,
+     "correlation": -0.1414762530880432
+    },
+    {
+     "slope": -14.484539180560954,
+     "scatter_ln_N": 0.03105735365101947,
+     "scatter_sunlight": 1.5891979299276928,
+     "correlation": -0.2830682367068003
+    },
+    {
+     "slope": -10.05252314058108,
+     "scatter_ln_N": 0.03721418597009314,
+     "scatter_sunlight": 1.947315758576452,
+     "correlation": -0.19210878563203604
+    },
+    {
+     "slope": -14.42757466583413,
+     "scatter_ln_N": 0.03247580915509146,
+     "scatter_sunlight": 1.6039625241922133,
+     "correlation": -0.29211852169328656
+    },
+    {
+     "slope": -5.969411592543791,
+     "scatter_ln_N": 0.024629441668474313,
+     "scatter_sunlight": 1.4866552726219755,
+     "correlation": -0.09889533728580566
+    }
+   ]
+  },
+  "Terra, weather left in, no line, tropical seas": {
+   "2019-2020": {
+    "slope": -10.686086309777423,
+    "scatter_ln_N": 0.0529046889392846,
+    "scatter_sunlight": 2.635348272359627,
+    "correlation": -0.2145234761289925
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -18.973888431317402,
+     "scatter_ln_N": 0.04032926801087972,
+     "scatter_sunlight": 2.456712672965743,
+     "correlation": -0.3114743698665327
+    },
+    {
+     "slope": -16.392581934841292,
+     "scatter_ln_N": 0.04070797453264134,
+     "scatter_sunlight": 2.058480086415405,
+     "correlation": -0.3241754983842439
+    },
+    {
+     "slope": -12.293854023745757,
+     "scatter_ln_N": 0.041454358115383734,
+     "scatter_sunlight": 2.395154836477615,
+     "correlation": -0.21277698608750095
+    },
+    {
+     "slope": -28.372121867741438,
+     "scatter_ln_N": 0.035339812037021676,
+     "scatter_sunlight": 2.9501390019899056,
+     "correlation": -0.33987058007136084
+    },
+    {
+     "slope": -12.691901274200832,
+     "scatter_ln_N": 0.037537272255221,
+     "scatter_sunlight": 2.3102021121624428,
+     "correlation": -0.20622410093812749
+    }
+   ]
+  },
+  "Terra, weather left in, no line, all seas 60 S-60 N": {
+   "2019-2020": {
+    "slope": -9.9092290074718,
+    "scatter_ln_N": 0.050122843575508405,
+    "scatter_sunlight": 2.3121730873162427,
+    "correlation": -0.21481036096302744
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -14.543162333963986,
+     "scatter_ln_N": 0.04012225046939854,
+     "scatter_sunlight": 2.1581256656542798,
+     "correlation": -0.27037554442110034
+    },
+    {
+     "slope": -12.977006050652292,
+     "scatter_ln_N": 0.039525910585106606,
+     "scatter_sunlight": 1.8626393016048421,
+     "correlation": -0.2753769773774951
+    },
+    {
+     "slope": -9.873794773844518,
+     "scatter_ln_N": 0.037367143643032126,
+     "scatter_sunlight": 2.142289066689701,
+     "correlation": -0.1722248940877917
+    },
+    {
+     "slope": -22.655150741845635,
+     "scatter_ln_N": 0.03484933106695279,
+     "scatter_sunlight": 2.527090084940468,
+     "correlation": -0.31242133126920096
+    },
+    {
+     "slope": -7.441143161277901,
+     "scatter_ln_N": 0.03706105024042896,
+     "scatter_sunlight": 2.0325783665810793,
+     "correlation": -0.13567820315347434
+    }
+   ]
+  },
+  "Terra, weather left in, line off, tropical seas": {
+   "2019-2020": {
+    "slope": -11.091556527018636,
+    "scatter_ln_N": 0.05756273134709699,
+    "scatter_sunlight": 3.190304372916327,
+    "correlation": -0.20012519620574112
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -12.862767133854478,
+     "scatter_ln_N": 0.027688111203849685,
+     "scatter_sunlight": 1.628761881622603,
+     "correlation": -0.21866040138205264
+    },
+    {
+     "slope": -19.165600462524466,
+     "scatter_ln_N": 0.03434556180778545,
+     "scatter_sunlight": 2.0542873995884547,
+     "correlation": -0.32042902828534436
+    },
+    {
+     "slope": -11.979367658826021,
+     "scatter_ln_N": 0.04137390301582533,
+     "scatter_sunlight": 2.3590730061534484,
+     "correlation": -0.2100965906584341
+    },
+    {
+     "slope": -26.043214297590115,
+     "scatter_ln_N": 0.03334366599233327,
+     "scatter_sunlight": 2.7380718111579587,
+     "correlation": -0.3171488181452617
+    },
+    {
+     "slope": -15.029824231430188,
+     "scatter_ln_N": 0.025005383818123207,
+     "scatter_sunlight": 2.0585099794513204,
+     "correlation": -0.18257211642277993
+    }
+   ]
+  },
+  "Terra, weather left in, line off, all seas 60 S-60 N": {
+   "2019-2020": {
+    "slope": -12.12685945610341,
+    "scatter_ln_N": 0.05002435309933359,
+    "scatter_sunlight": 2.8086362726037675,
+    "correlation": -0.21599033856232328
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -10.571466189636432,
+     "scatter_ln_N": 0.025261712855489196,
+     "scatter_sunlight": 1.4557832389052183,
+     "correlation": -0.1834430677639468
+    },
+    {
+     "slope": -16.362348921791074,
+     "scatter_ln_N": 0.031523349038158816,
+     "scatter_sunlight": 1.8170340153598514,
+     "correlation": -0.2838670227335349
+    },
+    {
+     "slope": -9.601293353365842,
+     "scatter_ln_N": 0.03748643076672522,
+     "scatter_sunlight": 2.118956063934123,
+     "correlation": -0.16985638574012338
+    },
+    {
+     "slope": -22.40385381699968,
+     "scatter_ln_N": 0.031908687207161286,
+     "scatter_sunlight": 2.3637432449488864,
+     "correlation": -0.30243452422729955
+    },
+    {
+     "slope": -10.925970245291925,
+     "scatter_ln_N": 0.02378240078454152,
+     "scatter_sunlight": 1.7772064100417035,
+     "correlation": -0.14621025552536157
+    }
+   ]
+  },
+  "Terra, winds taken out, no line, tropical seas": {
+   "2019-2020": {
+    "slope": -13.576375570823014,
+    "scatter_ln_N": 0.0529046889392846,
+    "scatter_sunlight": 2.329758548930269,
+    "correlation": -0.3082954355193104
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -10.282476142318947,
+     "scatter_ln_N": 0.04032926801087972,
+     "scatter_sunlight": 1.977592314541192,
+     "correlation": -0.20969172114489418
+    },
+    {
+     "slope": -15.445619092468858,
+     "scatter_ln_N": 0.04070797453264134,
+     "scatter_sunlight": 1.986423754271574,
+     "correlation": -0.3165285691459466
+    },
+    {
+     "slope": -8.198888807535512,
+     "scatter_ln_N": 0.041454358115383734,
+     "scatter_sunlight": 2.1308622678868523,
+     "correlation": -0.1595033512479635
+    },
+    {
+     "slope": -14.010495231092415,
+     "scatter_ln_N": 0.035339812037021676,
+     "scatter_sunlight": 1.704037319968481,
+     "correlation": -0.290561868692848
+    },
+    {
+     "slope": -10.06096464403352,
+     "scatter_ln_N": 0.037537272255221,
+     "scatter_sunlight": 1.988865122727794,
+     "correlation": -0.18988777302065823
+    }
+   ]
+  },
+  "Terra, winds taken out, no line, all seas 60 S-60 N": {
+   "2019-2020": {
+    "slope": -12.164090175309482,
+    "scatter_ln_N": 0.050122843575508405,
+    "scatter_sunlight": 2.103477027519921,
+    "correlation": -0.28985283942666784
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -9.69272798933098,
+     "scatter_ln_N": 0.04012225046939854,
+     "scatter_sunlight": 1.8152508279080946,
+     "correlation": -0.21423709282526593
+    },
+    {
+     "slope": -11.91223185202352,
+     "scatter_ln_N": 0.039525910585106606,
+     "scatter_sunlight": 1.7645814075356132,
+     "correlation": -0.2668291805872027
+    },
+    {
+     "slope": -8.549683211926617,
+     "scatter_ln_N": 0.037367143643032126,
+     "scatter_sunlight": 1.9434381694808063,
+     "correlation": -0.16438765364366145
+    },
+    {
+     "slope": -11.99692318236396,
+     "scatter_ln_N": 0.03484933106695279,
+     "scatter_sunlight": 1.679763049548218,
+     "correlation": -0.24889507355186105
+    },
+    {
+     "slope": -5.255746267361178,
+     "scatter_ln_N": 0.03706105024042896,
+     "scatter_sunlight": 1.7959820080894398,
+     "correlation": -0.10845513796256209
+    }
+   ]
+  },
+  "Terra, winds taken out, line off, tropical seas": {
+   "2019-2020": {
+    "slope": -13.40711701249292,
+    "scatter_ln_N": 0.05756273134709699,
+    "scatter_sunlight": 2.7410615391143165,
+    "correlation": -0.2815516046307333
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -7.834720907527482,
+     "scatter_ln_N": 0.027688111203849685,
+     "scatter_sunlight": 1.4666407088091498,
+     "correlation": -0.1479084975862179
+    },
+    {
+     "slope": -17.871101377649467,
+     "scatter_ln_N": 0.03434556180778545,
+     "scatter_sunlight": 1.7676977291458356,
+     "correlation": -0.34722736066185306
+    },
+    {
+     "slope": -8.271241889824266,
+     "scatter_ln_N": 0.04137390301582533,
+     "scatter_sunlight": 2.136383420230596,
+     "correlation": -0.16018358714517802
+    },
+    {
+     "slope": -16.6502180253473,
+     "scatter_ln_N": 0.03334366599233327,
+     "scatter_sunlight": 1.6108642811291938,
+     "correlation": -0.3446468551326583
+    },
+    {
+     "slope": -9.686915650804895,
+     "scatter_ln_N": 0.025005383818123207,
+     "scatter_sunlight": 1.6126554790690846,
+     "correlation": -0.15020259876088798
+    }
+   ]
+  },
+  "Terra, winds taken out, line off, all seas 60 S-60 N": {
+   "2019-2020": {
+    "slope": -14.325343121214356,
+    "scatter_ln_N": 0.05002435309933359,
+    "scatter_sunlight": 2.4712596050294473,
+    "correlation": -0.28998006567432144
+   },
+   "blocks of 2003-2018": [
+    {
+     "slope": -6.716645731438398,
+     "scatter_ln_N": 0.025261712855489196,
+     "scatter_sunlight": 1.3387524736030572,
+     "correlation": -0.12674036400694083
+    },
+    {
+     "slope": -14.991931689016784,
+     "scatter_ln_N": 0.031523349038158816,
+     "scatter_sunlight": 1.5891979299276928,
+     "correlation": -0.2973801352803251
+    },
+    {
+     "slope": -8.609960296463417,
+     "scatter_ln_N": 0.03748643076672522,
+     "scatter_sunlight": 1.947315758576452,
+     "correlation": -0.1657443992511898
+    },
+    {
+     "slope": -14.000659958772633,
+     "scatter_ln_N": 0.031908687207161286,
+     "scatter_sunlight": 1.6039625241922133,
+     "correlation": -0.27852438730966744
+    },
+    {
+     "slope": -5.6306642512220755,
+     "scatter_ln_N": 0.02378240078454152,
+     "scatter_sunlight": 1.4866552726219755,
+     "correlation": -0.09007516158711025
+    }
+   ]
+  }
+ },
+ "models, weather alone": {
+  "MRI-ESM3-4 over the observed ocean, 2019-2021 less 2003-2018": [
+   {
+    "slope": -22.02180612749368,
+    "scatter_ln_N": 0.05774373568570158,
+    "scatter_sunlight": 2.2492997148747427,
+    "correlation": -0.5653410009962015
+   },
+   {
+    "slope": -25.997935831050473,
+    "scatter_ln_N": 0.060226384086185095,
+    "scatter_sunlight": 2.4154249221731425,
+    "correlation": -0.6482344594673362
+   },
+   {
+    "slope": -18.956798780799755,
+    "scatter_ln_N": 0.04952116840332598,
+    "scatter_sunlight": 2.124292790464473,
+    "correlation": -0.44191781331926994
+   },
+   {
+    "slope": -20.10579478804901,
+    "scatter_ln_N": 0.05286516810990621,
+    "scatter_sunlight": 1.980092809832061,
+    "correlation": -0.536791112101273
+   }
+  ],
+  "UKESM1-0-LL, unchanged air and ocean, three years less sixteen": [
+   {
+    "slope": -22.19325107416896,
+    "scatter_ln_N": 0.022989720052841684,
+    "scatter_sunlight": 1.9043595095166677,
+    "correlation": -0.2679203305404592
+   },
+   {
+    "slope": -20.275000600925157,
+    "scatter_ln_N": 0.019966055766401727,
+    "scatter_sunlight": 1.8292417333379416,
+    "correlation": -0.2213003264053093
+   },
+   {
+    "slope": -15.468802924640261,
+    "scatter_ln_N": 0.029881476015551627,
+    "scatter_sunlight": 2.142030169882616,
+    "correlation": -0.21579092119289012
+   },
+   {
+    "slope": -23.51314539335327,
+    "scatter_ln_N": 0.020981205827227754,
+    "scatter_sunlight": 2.1155263142774223,
+    "correlation": -0.23319688335428698
+   },
+   {
+    "slope": -23.489866045109792,
+    "scatter_ln_N": 0.02588819661324632,
+    "scatter_sunlight": 2.3501790035167485,
+    "correlation": -0.2587506184357277
+   },
+   {
+    "slope": -31.58299602147077,
+    "scatter_ln_N": 0.02157254779618839,
+    "scatter_sunlight": 1.9161110862749318,
+    "correlation": -0.3555773441844419
+   },
+   {
+    "slope": -28.54328487693324,
+    "scatter_ln_N": 0.0225881604957863,
+    "scatter_sunlight": 1.9664333823976752,
+    "correlation": -0.3278729427848634
+   },
+   {
+    "slope": -24.213825348302596,
+    "scatter_ln_N": 0.022302272123696083,
+    "scatter_sunlight": 1.9200252253474972,
+    "correlation": -0.28125845168297603
+   },
+   {
+    "slope": -23.87628921398457,
+    "scatter_ln_N": 0.02690333424618313,
+    "scatter_sunlight": 1.9479082853306307,
+    "correlation": -0.3297649042923671
+   }
+  ],
+  "MRI-ESM2-0, unchanged air and ocean, three years less sixteen": [
+   {
+    "slope": -33.45079384816951,
+    "scatter_ln_N": 0.03320735239346249,
+    "scatter_sunlight": 2.1545466660181276,
+    "correlation": -0.5155666000078579
+   },
+   {
+    "slope": -27.722154914169828,
+    "scatter_ln_N": 0.03332884140884577,
+    "scatter_sunlight": 1.9601128575719988,
+    "correlation": -0.47137454411187263
+   },
+   {
+    "slope": -27.564955553232263,
+    "scatter_ln_N": 0.03871910811616012,
+    "scatter_sunlight": 2.105021617123106,
+    "correlation": -0.5070211562679316
+   },
+   {
+    "slope": -33.182852840169126,
+    "scatter_ln_N": 0.0343343048089795,
+    "scatter_sunlight": 2.081885778095622,
+    "correlation": -0.5472491314523739
+   }
+  ],
+  "MIROC6, unchanged air and ocean, three years less sixteen": [
+   {
+    "slope": -50.234915260543964,
+    "scatter_ln_N": 0.0375831173934568,
+    "scatter_sunlight": 2.3739888318073508,
+    "correlation": -0.795279527936966
+   },
+   {
+    "slope": -47.71234455031342,
+    "scatter_ln_N": 0.03371770128209288,
+    "scatter_sunlight": 2.120141472399452,
+    "correlation": -0.7587939776467229
+   },
+   {
+    "slope": -49.806794916529284,
+    "scatter_ln_N": 0.03454014990952672,
+    "scatter_sunlight": 2.245494556900824,
+    "correlation": -0.7661270688201253
+   },
+   {
+    "slope": -39.75584849130615,
+    "scatter_ln_N": 0.031732582790446995,
+    "scatter_sunlight": 1.7719152162401552,
+    "correlation": -0.7119729782171793
+   }
+  ]
+ }
+}
